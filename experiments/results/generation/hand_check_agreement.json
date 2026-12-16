@@ -1,0 +1,126 @@
+{
+  "all": {
+    "n": 30,
+    "agree": 23,
+    "percent_agreement": 0.7666666666666667,
+    "cohen_kappa": 0.4927536231884059,
+    "table": {
+      "rows": "author",
+      "columns": "judge",
+      "labels": [
+        "CORRECT",
+        "INCORRECT"
+      ],
+      "matrix": [
+        [
+          6,
+          7
+        ],
+        [
+          0,
+          17
+        ]
+      ]
+    }
+  },
+  "A": {
+    "n": 10,
+    "agree": 9,
+    "percent_agreement": 0.9,
+    "cohen_kappa": 0.7826086956521738,
+    "table": {
+      "rows": "author",
+      "columns": "judge",
+      "labels": [
+        "CORRECT",
+        "INCORRECT"
+      ],
+      "matrix": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "B": {
+    "n": 10,
+    "agree": 6,
+    "percent_agreement": 0.6,
+    "cohen_kappa": 0.19999999999999996,
+    "table": {
+      "rows": "author",
+      "columns": "judge",
+      "labels": [
+        "CORRECT",
+        "INCORRECT"
+      ],
+      "matrix": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "C": {
+    "n": 10,
+    "agree": 8,
+    "percent_agreement": 0.8,
+    "cohen_kappa": 0.5454545454545454,
+    "table": {
+      "rows": "author",
+      "columns": "judge",
+      "labels": [
+        "CORRECT",
+        "INCORRECT"
+      ],
+      "matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "note": "Cohen's kappa is undefined (NaN) when chance agreement is 1, i.e. both raters give one and the same verdict to every item in the block.",
+  "metadata": {
+    "created_utc": "2026-12-15T23:47:53+00:00",
+    "git_commit": "29c5e876c0a43b7cbfef18f9f8cac95ec634148d",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

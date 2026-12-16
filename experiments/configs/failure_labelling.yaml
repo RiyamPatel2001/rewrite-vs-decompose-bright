@@ -1,0 +1,40 @@
+# Failure labelling export (experiments/protocol.md, "Failure labelling").
+data_config: experiments/configs/bright_data.yaml
+r3_run: experiments/results/rrf_bm25_sbert       # <domain>/run.json and metrics.json (fused R3), committed
+labels: main
+top_n: 10
+sample: {size: 30, seed: 0}
+round2: {per_domain: 10, seed: 1, domain_order: [leetcode, stackoverflow]}
+truncate_chars: {retrieved: 1500, gold: 6000}
+categories:
+  - vocabulary mismatch
+  - needs an algorithmic insight
+  - doubtful gold label
+  - duplicate or degenerate passage
+  - under-specified query
+  - other
+export_dir: experiments/results/failure_labelling/export   # shown to the annotator
+key_dir: experiments/results/failure_labelling/key         # never shown; not committed until both rounds are done
+key_methods:                                               # fused runs, checked against their manifests
+  manifests:
+    - experiments/results/llm_retrieval/uncommitted_files_manifest.json
+    - experiments/results/llm_r3_fusion/uncommitted_files_manifest.json
+  primary:                                                 # <name>: run.json path pattern with {domain}
+    flan-t5-base/r4: experiments/results/llm_retrieval/flan-t5-base/r4/fused/{domain}/run.json
+    qwen3.5-4b/r5: experiments/results/llm_retrieval/qwen3.5-4b/r5/fused/{domain}/run.json
+    qwen3.5-4b/r5b: experiments/results/llm_retrieval/qwen3.5-4b/r5b/fused/{domain}/run.json
+    qwen3.5-4b/r6: experiments/results/llm_retrieval/qwen3.5-4b/r6/fused/{domain}/run.json
+    qwen3.5-4b/r7: experiments/results/llm_retrieval/qwen3.5-4b/r7/fused/{domain}/run.json
+    qwen3.5-9b/r5: experiments/results/llm_retrieval/qwen3.5-9b/r5/fused/{domain}/run.json
+    qwen3.5-9b/r5b: experiments/results/llm_retrieval/qwen3.5-9b/r5b/fused/{domain}/run.json
+    qwen3.5-9b/r6: experiments/results/llm_retrieval/qwen3.5-9b/r6/fused/{domain}/run.json
+    qwen3.5-9b/r7: experiments/results/llm_retrieval/qwen3.5-9b/r7/fused/{domain}/run.json
+  exploratory_r3_fusion:
+    r3+qwen3.5-4b/r5: experiments/results/llm_r3_fusion/qwen3.5-4b/r5/{domain}/run.json
+    r3+qwen3.5-4b/r5b: experiments/results/llm_r3_fusion/qwen3.5-4b/r5b/{domain}/run.json
+    r3+qwen3.5-4b/r6: experiments/results/llm_r3_fusion/qwen3.5-4b/r6/{domain}/run.json
+    r3+qwen3.5-4b/r7: experiments/results/llm_r3_fusion/qwen3.5-4b/r7/{domain}/run.json
+    r3+qwen3.5-9b/r5: experiments/results/llm_r3_fusion/qwen3.5-9b/r5/{domain}/run.json
+    r3+qwen3.5-9b/r5b: experiments/results/llm_r3_fusion/qwen3.5-9b/r5b/{domain}/run.json
+    r3+qwen3.5-9b/r6: experiments/results/llm_r3_fusion/qwen3.5-9b/r6/{domain}/run.json
+    r3+qwen3.5-9b/r7: experiments/results/llm_r3_fusion/qwen3.5-9b/r7/{domain}/run.json

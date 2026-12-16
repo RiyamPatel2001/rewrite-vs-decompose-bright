@@ -1,0 +1,63 @@
+{
+  "config_hash": "887d4f77866fcef3dd9fad074baabb7cb3f11a2a76d7878c8413831dc52ad3b6",
+  "settings": {
+    "method": "r4",
+    "flan": {
+      "model": "google/flan-t5-base",
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "source": "app/featurization/feature_pipeline_bright.py (QueryReformulator.reformulate_query)",
+      "dtype": "float32",
+      "original_dtype": "float16",
+      "device": "mps",
+      "query_chars": 300,
+      "input_max_length": 512,
+      "output_max_length": 100,
+      "num_beams": 4,
+      "early_stopping": true,
+      "do_sample": false,
+      "fallback_chars": 200,
+      "identity_check_queries": 10
+    },
+    "domain": "stackoverflow",
+    "data_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "short_output_words": 5
+  },
+  "queries_source": {
+    "dataset": "xlangai/BRIGHT",
+    "file": "examples/stackoverflow-00000-of-00001.parquet",
+    "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "file_sha256": "620ce4a28ed2e53376d01518ebc9d58b064322023e0583fbf8e4252c37533869"
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T16:44:26+00:00",
+    "git_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "torch": "2.15.0",
+      "transformers": "5.27.1"
+    }
+  }
+}

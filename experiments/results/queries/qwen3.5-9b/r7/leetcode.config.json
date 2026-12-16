@@ -1,0 +1,62 @@
+{
+  "config_hash": "3a00972af61c446ac9a7d54e84651c116880a6636ec0a37d1af577eeca35ea76",
+  "settings": {
+    "model": "qwen3.5-9b",
+    "model_repo": "mlx-community/Qwen3.5-9B-MLX-4bit",
+    "model_revision": "938d8919941c6e7efd3c7150eff7fe9d12afa631",
+    "max_new_tokens": 200,
+    "message_template": "{prompt}\n\n{query}",
+    "enable_thinking": false,
+    "sampler": "greedy",
+    "short_output_words": 5,
+    "method": "r7",
+    "prompt": "Break the programming question below into exactly 3 search queries, each targeting a different concept or piece of knowledge needed to answer it. Do not solve it or write code. Reply with 3 lines, one query per line, at most 30 words each.",
+    "parse": "multi",
+    "input": "r5",
+    "domain": "leetcode",
+    "data_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7"
+  },
+  "inputs": {
+    "r5_file": "experiments/results/queries/qwen3.5-9b/r5/leetcode.jsonl",
+    "r5_file_sha256": "28181068ccff2bc9478d6958b97bb1051f3d43601bf8c302b76d5e36f59ca601"
+  },
+  "queries_source": {
+    "dataset": "xlangai/BRIGHT",
+    "file": "examples/leetcode-00000-of-00001.parquet",
+    "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "file_sha256": "3c4aa60809c396ae806252f3713f636ebf808a235a27b382cdaf5978894f7fd0"
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T18:16:00+00:00",
+    "git_commit": "d545f070a1619807119a9857f92b6ce6d9e6add1",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.27.1"
+    }
+  }
+}

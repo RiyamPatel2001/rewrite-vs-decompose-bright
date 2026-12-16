@@ -1,0 +1,54 @@
+id,year,title
+W4412888252,2025,CtrlA: Adaptive Retrieval-Augmented Generation via Inherent Control
+W4412673508,2025,Distillation and Refinement of Reasoning in Small Language Models for Document Re-ranking
+W4417091715,2025,FreshStack: Building Realistic Benchmarks for Evaluating Retrieval on Technical Documents
+W7137820405,2025,Hint-Augmented Re-ranking: Efficient Product Search using LLM-Based Query Decomposition
+W4411811400,2025,Instruction Tuning TextFlow Semi-automatic RFCs Generation
+W4415056030,2025,Reason to Retrieve: Enhancing Query Understanding through Decomposition and Interpretation
+W4416036052,2025,Reinforced Query Reasoners for Reasoning-intensive Retrieval Tasks
+W4410730188,2025,Rethinking Sparse Lexical Representations for Image Retrieval in the Age of Rising Multi-modal Large Language Models
+W4416034633,2025,SQUARE: Unsupervised Retrieval Adaptation via Synthetic Data
+W4416076398,2025,SUCEA: Reasoning-Intensive Retrieval for Adversarial Fact-checking through Claim Decomposition and Editing
+W4416188982,2025,Think Before You Retrieve: Learning Test-Time Adaptive Search with Small Language Models
+W4416033948,2025,ThinkQE: Query Expansion via an Evolving Thinking Process
+W7223784202,2026,ACARE: Agent-Context-Aware Reranker for Iterative Search
+W7166878173,2026,Adaptive Retrieval for Reasoning
+W7164828678,2026,ADORE: Iterative Query Expansion with Retrieval-Grounded Relevance Feedback
+W7160601368,2026,AgenticRAG: Agentic Retrieval for Enterprise Knowledge Bases
+W7168404336,2026,APR: Adaptive Personalised Reranking For Conversational Search
+W7168369358,2026,"Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead"
+W7154572266,2026,AtomRAG: atomic query decomposition for multi-hop retrieval-augmented generation
+W4416065682,2026,Benchmarking Information Retrieval Models on Complex Retrieval Tasks
+W7204907943,2026,Beyond Polarization: The Generative Constraint of Chain-of-Thought in Pointwise Reranking
+W7138347032,2026,Compute Allocation for Reasoning-Intensive Retrieval Agents
+W4415067971,2026,CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval
+W7240039327,2026,DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models
+W7202193110,2026,Difficulty-Gated Fusion of Reasoning Views for Temporal Retrieval
+W7171528359,2026,Do Current Retrievers Cover All the Evidence? A Controlled Study of Conjunctive Cross-Page Retrieval
+W7140116796,2026,Does Reasoning Make Search More Fair? Comparing Fairness in Reasoning and Non-reasoning Rerankers
+W7203461227,2026,GEM: A Generative Embedding Model Bridging Reasoning and Retrieval
+W7207683437,2026,Group-Aware Adaptive Retrieval for Evidence Navigation
+W7117971379,2026,"Knowledge Graphs as Unified Agentic Memory for Improved Retrieval, Reasoning and Causal Analysis in Cloud Database Operations"
+W7128061190,2026,Knowledge intensive agents
+W7168410131,2026,Learning to Route Queries to Heads for Attention-based Re-ranking with Large Language Models
+W4415275277,2026,LLM-guided Hierarchical Search for End-to-end Reasoning Intensive Retrieval
+W7152430146,2026,MARVEL: Multimodal Adaptive Reasoning-intensiVe Expand-rerank and retrievaL
+W7140094796,2026,Metacognitive Multi-agent Retrieval-Augmented Generation for Multi-hop Reasoning
+W7236012171,2026,MIPR: A Benchmark for Reasoning-Intensive Multimodal Intent-to-Product Retrieval with Multi-Category Solutions
+W4415955445,2026,Prior Knowledge Makes It Possible: From Sublinear Graph Algorithms to LLM Test-Time Methods
+W7214649287,2026,QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking
+W7128060910,2026,RAG without Forgetting: Continual Query-Infused Key Memory
+W7197023394,2026,"RCT-MARS: when per-query retrieval routing fails, and what it takes to succeed"
+W7166826261,2026,RECOR: Reasoning-focused Multi-turn Conversational Retrieval Benchmark
+W7213278429,2026,Route Me If You Can: A Benchmark for Query Reformulation Selection
+W7127882076,2026,SAGE: Benchmarking and Improving Retrieval for Deep Research Agents
+W7223846386,2026,SkillQR: Agentic Skill Discovery for Reason-Intensive Query Rewriting
+W7131883812,2026,SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG
+W7135243898,2026,Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections
+W7126080494,2026,Taxonomy of the Retrieval System Framework: Pitfalls and Paradigms
+W7140085706,2026,Test-time Corpus Feedback: From Retrieval to RAG
+W7155379360,2026,Test-time Corpus Feedback: From Retrieval to RAG
+W7213344824,2026,The Magnitude Mirage: Rethinking Confidence for Reasoning-Intensive Retrieval
+W7241623902,2026,To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents
+W7140115539,2026,Tutorial on Reasoning for IR & IR for Reasoning
+W7164048559,2026,When Should Queries Be Decomposed? A Stage-Aware Study of Query Decomposition for Multi-Condition Retrieval

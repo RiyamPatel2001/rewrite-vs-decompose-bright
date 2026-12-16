@@ -1,0 +1,4569 @@
+{
+  "agent": "app/agents/verifier_agent.py VerifierAgent() defaults",
+  "documents": "condition B's five truncated R3 documents, as shown in B's prompt, for every condition",
+  "rows": [
+    {
+      "domain": "leetcode",
+      "query_id": "6",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "6",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.625,
+      "total_claims": 8,
+      "unsupported_claims": 3,
+      "issues": [
+        "LOW CONFIDENCE: Only 62.5% of claims verified",
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "6",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6666666666666666,
+      "total_claims": 6,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 66.7% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "131",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.75,
+      "total_claims": 4,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "131",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "131",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "119",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "119",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 4,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "119",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3333333333333333,
+      "total_claims": 6,
+      "unsupported_claims": 4,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 33.3% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "77",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "77",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 2,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "77",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 8,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "78",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "78",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "78",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "99",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 1,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "99",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 5,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "99",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.75,
+      "total_claims": 4,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "10",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "10",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "10",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6666666666666666,
+      "total_claims": 3,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 66.7% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "49",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.5,
+      "total_claims": 6,
+      "unsupported_claims": 3,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 3 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "49",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "49",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "9",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "9",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "9",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "26",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 1,
+      "unsupported_claims": 1,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "26",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "26",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "54",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "54",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 5,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "54",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 5,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "82",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "82",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "82",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "61",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "61",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "61",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 5,
+      "unsupported_claims": 3,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "33",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "33",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "33",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 4,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "117",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "117",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "117",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "48",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "48",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "48",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "3",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3333333333333333,
+      "total_claims": 3,
+      "unsupported_claims": 2,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 33.3% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "3",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 5,
+      "unsupported_claims": 3,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "3",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (25.0%)",
+      "confidence": 0.25,
+      "total_claims": 4,
+      "unsupported_claims": 3,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 25.0% of claims verified",
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "2",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6666666666666666,
+      "total_claims": 3,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 66.7% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "2",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 4,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "2",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 3,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "67",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "67",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "67",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "93",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "93",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "93",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "1",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6666666666666666,
+      "total_claims": 6,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 66.7% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "1",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "1",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "71",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "71",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "71",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "110",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 10,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "110",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "110",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "60",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "60",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 2,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "60",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "91",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 6,
+      "unsupported_claims": 3,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "91",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 2,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "91",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "38",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 1,
+      "unsupported_claims": 1,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "38",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 2,
+      "unsupported_claims": 2,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "38",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.375,
+      "total_claims": 8,
+      "unsupported_claims": 5,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 37.5% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "65",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "65",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "65",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "132",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 8,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "132",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "132",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "19",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 2,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "19",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 4,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "19",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3333333333333333,
+      "total_claims": 9,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 33.3% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "92",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "92",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "92",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "133",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "133",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "133",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "116",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "116",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "116",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "0",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 1,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "0",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "0",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "102",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "102",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6666666666666666,
+      "total_claims": 6,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 66.7% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "102",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8333333333333334,
+      "total_claims": 6,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "31",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "31",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "31",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "23",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "23",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "23",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "101",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "101",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "101",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6666666666666666,
+      "total_claims": 6,
+      "unsupported_claims": 2,
+      "issues": [
+        "LOW CONFIDENCE: Only 66.7% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "141",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "141",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "141",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "56",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "56",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "56",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "107",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "107",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "107",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "115",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "115",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "115",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "59",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 1,
+      "unsupported_claims": 1,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "59",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "59",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "88",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "88",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "88",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "69",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 2,
+      "unsupported_claims": 1,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "69",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "69",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "134",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 5,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "134",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 1,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "134",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "40",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "40",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 5,
+      "unsupported_claims": 4,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "40",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "75",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "75",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 3,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "75",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 10,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "111",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "111",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "111",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "63",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "63",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "63",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "128",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "128",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "leetcode",
+      "query_id": "128",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "5",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "5",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "5",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "108",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "108",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "108",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "82",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "82",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "82",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "57",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "57",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "57",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "60",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "60",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "60",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "92",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "92",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "92",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "8",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "8",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "8",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "35",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "35",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "35",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "103",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "103",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "103",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "19",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "19",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "19",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "40",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "40",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "40",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "62",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "62",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "62",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "46",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "46",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "46",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "24",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "24",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "24",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "73",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "73",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "73",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Code appears incomplete",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "36",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "36",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "36",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "2",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "2",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "2",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "101",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "101",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "101",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "50",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "50",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "50",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "75",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "75",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 1.0,
+      "total_claims": 10,
+      "unsupported_claims": 0,
+      "issues": []
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "75",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "1",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "1",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "1",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "55",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "55",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "55",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "88",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "88",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "88",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "43",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "43",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "43",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "74",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3333333333333333,
+      "total_claims": 3,
+      "unsupported_claims": 2,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 33.3% of claims verified",
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "74",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "74",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "29",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "29",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "29",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "49",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "49",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "49",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "109",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "109",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "109",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "13",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "13",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "13",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "72",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "72",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "72",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "110",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "110",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "110",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "3",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "3",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "3",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "0",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "0",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "0",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "81",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "81",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "81",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "22",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "22",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "22",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "17",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "17",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "17",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified",
+        "CODE INCOMPLETE: Function may be missing return statement"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "79",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "79",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "79",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "116",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "116",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (0.0%)",
+      "confidence": 0.0,
+      "total_claims": 10,
+      "unsupported_claims": 10,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 0.0% of claims verified",
+        "UNVERIFIED: 10 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "116",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "107",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "107",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "107",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "87",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "87",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "87",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "52",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "52",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "52",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "45",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "45",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "45",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "70",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "70",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "70",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "53",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "53",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "53",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.4,
+      "total_claims": 10,
+      "unsupported_claims": 6,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 40.0% of claims verified",
+        "UNVERIFIED: 6 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "111",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "111",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "111",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "31",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "31",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.42857142857142855,
+      "total_claims": 7,
+      "unsupported_claims": 4,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 42.9% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "31",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.42857142857142855,
+      "total_claims": 7,
+      "unsupported_claims": 4,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 42.9% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "59",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "59",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.5,
+      "total_claims": 10,
+      "unsupported_claims": 5,
+      "issues": [
+        "LOW CONFIDENCE: Only 50.0% of claims verified",
+        "UNVERIFIED: 5 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "59",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "89",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.9,
+      "total_claims": 10,
+      "unsupported_claims": 1,
+      "issues": [
+        "UNVERIFIED: 1 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "89",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "89",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "48",
+      "condition": "A",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.7,
+      "total_claims": 10,
+      "unsupported_claims": 3,
+      "issues": [
+        "UNVERIFIED: 3 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "48",
+      "condition": "B",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.8,
+      "total_claims": 10,
+      "unsupported_claims": 2,
+      "issues": [
+        "UNVERIFIED: 2 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "48",
+      "condition": "C",
+      "is_hallucinating": false,
+      "suggest_regeneration": false,
+      "regeneration_reason": "Quality acceptable",
+      "confidence": 0.6,
+      "total_claims": 10,
+      "unsupported_claims": 4,
+      "issues": [
+        "LOW CONFIDENCE: Only 60.0% of claims verified",
+        "UNVERIFIED: 4 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "105",
+      "condition": "A",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (20.0%)",
+      "confidence": 0.2,
+      "total_claims": 10,
+      "unsupported_claims": 8,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 20.0% of claims verified",
+        "UNVERIFIED: 8 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "105",
+      "condition": "B",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Answer contains hallucinations",
+      "confidence": 0.3,
+      "total_claims": 10,
+      "unsupported_claims": 7,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 30.0% of claims verified",
+        "UNVERIFIED: 7 claims cannot be verified"
+      ]
+    },
+    {
+      "domain": "stackoverflow",
+      "query_id": "105",
+      "condition": "C",
+      "is_hallucinating": true,
+      "suggest_regeneration": true,
+      "regeneration_reason": "Confidence too low (10.0%)",
+      "confidence": 0.1,
+      "total_claims": 10,
+      "unsupported_claims": 9,
+      "issues": [
+        "HALLUCINATION: More than 50% of claims are unsupported",
+        "LOW CONFIDENCE: Only 10.0% of claims verified",
+        "UNVERIFIED: 9 claims cannot be verified"
+      ]
+    }
+  ],
+  "metadata": {
+    "created_utc": "2026-12-13T22:09:49+00:00",
+    "git_commit": "04d3c340ee4de98dd4f7e375efd8378c09820326",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

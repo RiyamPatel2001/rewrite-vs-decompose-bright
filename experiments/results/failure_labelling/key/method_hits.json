@@ -1,0 +1,4404 @@
+{
+  "note": "Do not show to the annotator. Fused runs; rank of first gold document within top 100.",
+  "metadata": {
+    "created_utc": "2026-12-12T19:12:58+00:00",
+    "git_commit": "b3e1f9e0b2ce701a50cba9c95ac0ce6a826d0e31",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  },
+  "methods": {
+    "flan-t5-base/r4|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/fused/leetcode/run.json",
+      "sha256": "214c8bfac86c8ad9fc75e1ca7a18110440b6d0ca7359a8ddfcf22ee76794a2c6"
+    },
+    "flan-t5-base/r4|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/fused/stackoverflow/run.json",
+      "sha256": "7f67e4125cc8b85379090a14d1d307d83703f9da55ed2829762b7808c2257f15"
+    },
+    "qwen3.5-4b/r5|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/fused/leetcode/run.json",
+      "sha256": "6531ab39f524c6c0530c81f6638b05bcb38c950a303adb155b38eb1201c87329"
+    },
+    "qwen3.5-4b/r5|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/fused/stackoverflow/run.json",
+      "sha256": "bdca08005fb2e5e1066bd251096ddc3f389472124cfbf0e6450fd43594c75dbb"
+    },
+    "qwen3.5-4b/r5b|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/fused/leetcode/run.json",
+      "sha256": "b6ec85ee5427a6796404b562a6e0b5dddafb735a479834e9ff92c685194017ae"
+    },
+    "qwen3.5-4b/r5b|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/fused/stackoverflow/run.json",
+      "sha256": "9f9a979fb09ec3c01c1809990f2f8a18e6eaadd993303d731518790ec1d9a990"
+    },
+    "qwen3.5-4b/r6|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/fused/leetcode/run.json",
+      "sha256": "3345cc92beec2f334c7164619a59237bef45df3f3acd67cf468c173553f3e5f0"
+    },
+    "qwen3.5-4b/r6|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/fused/stackoverflow/run.json",
+      "sha256": "95e372b08a3278aa6217048df4b00bc4ce35a403805a91e8f79c66dfecdd8462"
+    },
+    "qwen3.5-4b/r7|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/fused/leetcode/run.json",
+      "sha256": "a40a327aa8867f52ee857d9442b3fd9c5b86ad05c528366f80e6f737b23a7650"
+    },
+    "qwen3.5-4b/r7|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/fused/stackoverflow/run.json",
+      "sha256": "99035b1144caf354b4dbed939211784c24658f43e122058455ff6c44e2e6f35f"
+    },
+    "qwen3.5-9b/r5|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/fused/leetcode/run.json",
+      "sha256": "1f3b0728bbe59b711941217cc890caf343927ae28e0513ed78a0309bb6c7988d"
+    },
+    "qwen3.5-9b/r5|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/fused/stackoverflow/run.json",
+      "sha256": "dd3f53a64f0d0463284aa75f5c43fa6d8a3e16b0e91f9cd3e08028b23c202c64"
+    },
+    "qwen3.5-9b/r5b|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/fused/leetcode/run.json",
+      "sha256": "6ed126069cfce68feb5c76e280e2354e4258434161040dfdf376aeb5f335cbc1"
+    },
+    "qwen3.5-9b/r5b|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/fused/stackoverflow/run.json",
+      "sha256": "554ad6e82af0f894dd37b080dba739d5ea54b4d263fa4cd0a7fb60cab7529857"
+    },
+    "qwen3.5-9b/r6|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/fused/leetcode/run.json",
+      "sha256": "d57aaf3c88b6621013e2a544bb6b100af7aab2c61ee547412f5ce0115a20002b"
+    },
+    "qwen3.5-9b/r6|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/fused/stackoverflow/run.json",
+      "sha256": "13965870043c3967398714f4e3c2a3eabc4d4212ea54e4aa3acbefc54b39df97"
+    },
+    "qwen3.5-9b/r7|leetcode": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/fused/leetcode/run.json",
+      "sha256": "c935f3895c300d518342a0e60298d1397079f3255286e62a0d85a03ad7ffb698"
+    },
+    "qwen3.5-9b/r7|stackoverflow": {
+      "group": "primary",
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/fused/stackoverflow/run.json",
+      "sha256": "f75269863d01d0eb95d8d888ab209444e44bd18cd4d78a8e63407f47b41c6be6"
+    },
+    "r3+qwen3.5-4b/r5|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5/leetcode/run.json",
+      "sha256": "dd51835d41faae7aa858b1f762d1ead0042c7bedf344289308266cf3265b3371"
+    },
+    "r3+qwen3.5-4b/r5|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5/stackoverflow/run.json",
+      "sha256": "156b41ad661dc2f5935005b340a3060383c5a586e8624a2accbc39dcb868e64f"
+    },
+    "r3+qwen3.5-4b/r5b|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5b/leetcode/run.json",
+      "sha256": "8e5118752d0ae063f157305e30aa705aaf84f2e2dc82d0f1c6ac77532b662da1"
+    },
+    "r3+qwen3.5-4b/r5b|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5b/stackoverflow/run.json",
+      "sha256": "9a6589d8159833e76421c7ea7f677ef6d00f11c1b280b89ddcb7d9fc786f202e"
+    },
+    "r3+qwen3.5-4b/r6|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r6/leetcode/run.json",
+      "sha256": "3162acfa08a92c8e1bb235ee96e129ac81e05409913c3184d8c05e62d7a84517"
+    },
+    "r3+qwen3.5-4b/r6|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r6/stackoverflow/run.json",
+      "sha256": "4f8657f22d5e07c091a8c3b1bc0c3d1324716c54501f9443d87339d653b1e34a"
+    },
+    "r3+qwen3.5-4b/r7|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r7/leetcode/run.json",
+      "sha256": "0328265dc77d44cc5a3526c613bb6cd0c11f06c996c7427ab724e6846eac8c92"
+    },
+    "r3+qwen3.5-4b/r7|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r7/stackoverflow/run.json",
+      "sha256": "ef20af85aa66d5c29675c6829073e931ac33f5ecffac7b75200b564ce5337a63"
+    },
+    "r3+qwen3.5-9b/r5|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5/leetcode/run.json",
+      "sha256": "4e7b4dafd1931c48712edcd08e0200aeb74b2febf6a2a1259684b0d6024225af"
+    },
+    "r3+qwen3.5-9b/r5|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5/stackoverflow/run.json",
+      "sha256": "e5e86462b930333dab36e4428a9aa42188fee3a71a64211f69b63a4a5e1e4af0"
+    },
+    "r3+qwen3.5-9b/r5b|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5b/leetcode/run.json",
+      "sha256": "7e4b1b669f2a6fcbbaf018139cbb04dbe58602710dee6fe32603ee31bbbddb67"
+    },
+    "r3+qwen3.5-9b/r5b|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5b/stackoverflow/run.json",
+      "sha256": "7b0b9b21130e9ac562080eadefa543b179b98076a49f9e013c3d110857d493b2"
+    },
+    "r3+qwen3.5-9b/r6|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r6/leetcode/run.json",
+      "sha256": "1dcf583c8aad9ae1f68f804c0b33b934b60602c3e0b24c4156d6a7eb0099c95d"
+    },
+    "r3+qwen3.5-9b/r6|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r6/stackoverflow/run.json",
+      "sha256": "70451509e4d5d788f4769df15b232694cc53ba4dcec2a4798c7856b9d801abd5"
+    },
+    "r3+qwen3.5-9b/r7|leetcode": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r7/leetcode/run.json",
+      "sha256": "f5f920d01972766667a87c8f94f3a413528990853bb83639b40640c787065500"
+    },
+    "r3+qwen3.5-9b/r7|stackoverflow": {
+      "group": "exploratory_r3_fusion",
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r7/stackoverflow/run.json",
+      "sha256": "139c16baaea2ae2dd4769c532fe30de7145caf866975b57b895b40f9b3e06e8d"
+    }
+  },
+  "queries": {
+    "leetcode/115": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 71
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 54
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 46
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      }
+    },
+    "leetcode/93": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/118": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 82
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 92
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 66
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 65
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 61
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      }
+    },
+    "leetcode/86": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 86
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 91
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 91
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      }
+    },
+    "leetcode/111": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 65
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 69
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/38": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/114": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 12
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      }
+    },
+    "leetcode/66": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 49
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 43
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      }
+    },
+    "leetcode/107": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 12
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/63": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/94": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 69
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 66
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      }
+    },
+    "leetcode/32": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/124": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 55
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      }
+    },
+    "leetcode/7": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 66
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 68
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 64
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 64
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 63
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 74
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 70
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 62
+      }
+    },
+    "leetcode/109": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 62
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/75": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 38
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 37
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      }
+    },
+    "leetcode/138": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/120": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/141": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/45": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/23": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/77": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 54
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 95
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 95
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 91
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 92
+      }
+    },
+    "leetcode/11": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 40
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 35
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 45
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      }
+    },
+    "leetcode/68": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/113": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 98
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/85": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 43
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 40
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 30
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      }
+    },
+    "leetcode/133": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 94
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 89
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 91
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/57": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 59
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 62
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 56
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 52
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 53
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 57
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 52
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 50
+      }
+    },
+    "leetcode/10": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "leetcode/135": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      }
+    },
+    "stackoverflow/64": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      }
+    },
+    "stackoverflow/63": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 13
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      }
+    },
+    "stackoverflow/59": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 41
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 57
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 35
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 91
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 70
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 62
+      }
+    },
+    "stackoverflow/60": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 34
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 56
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 64
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 13
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/115": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 39
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      }
+    },
+    "stackoverflow/19": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/87": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 35
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 42
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 30
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      }
+    },
+    "stackoverflow/36": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/69": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/106": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 40
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 10
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 44
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 50
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 40
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 43
+      }
+    },
+    "stackoverflow/66": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 34
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 96
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 13
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 11
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 90
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 94
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 52
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 13
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 12
+      }
+    },
+    "stackoverflow/17": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 54
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 58
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 64
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 44
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 40
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 41
+      }
+    },
+    "stackoverflow/90": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 44
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 30
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 10
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 13
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      }
+    },
+    "stackoverflow/0": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 77
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 16
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 37
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 69
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 59
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 60
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 65
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 65
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 56
+      }
+    },
+    "stackoverflow/80": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 24
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 57
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 35
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 58
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 42
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 54
+      }
+    },
+    "stackoverflow/51": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 88
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 73
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 37
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/2": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 100
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 85
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 39
+      }
+    },
+    "stackoverflow/94": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 10
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 32
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 13
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 61
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 49
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 32
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 60
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 88
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 39
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      }
+    },
+    "stackoverflow/81": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 84
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 84
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 66
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 51
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 94
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 44
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 42
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 45
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 46
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 30
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 48
+      }
+    },
+    "stackoverflow/23": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 48
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 41
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 53
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 44
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 11
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 50
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 11
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 52
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      }
+    },
+    "stackoverflow/11": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 81
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/78": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/4": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    },
+    "stackoverflow/35": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 10
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 11
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 66
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 64
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 52
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 54
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 42
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 47
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 65
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 38
+      }
+    },
+    "stackoverflow/86": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 40
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 39
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 12
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 36
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 37
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 14
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 15
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      }
+    },
+    "stackoverflow/54": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 1
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      }
+    },
+    "stackoverflow/104": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": true,
+        "first_gold_rank": 10
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 5
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 11
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 3
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 8
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": true,
+        "first_gold_rank": 6
+      }
+    },
+    "stackoverflow/27": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 18
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 33
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 34
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 20
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 38
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 17
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 22
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 27
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 28
+      }
+    },
+    "stackoverflow/1": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 2
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 7
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": true,
+        "first_gold_rank": 4
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 11
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": true,
+        "first_gold_rank": 9
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 12
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 19
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 21
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 26
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 23
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 29
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": 35
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 39
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 42
+      }
+    },
+    "stackoverflow/93": {
+      "flan-t5-base/r4": {
+        "gold_in_top10": false,
+        "first_gold_rank": 25
+      },
+      "qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 67
+      },
+      "qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 31
+      },
+      "qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 38
+      },
+      "qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 82
+      },
+      "r3+qwen3.5-4b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-4b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 99
+      },
+      "r3+qwen3.5-4b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": 67
+      },
+      "r3+qwen3.5-9b/r5": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r5b": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      },
+      "r3+qwen3.5-9b/r6": {
+        "gold_in_top10": false,
+        "first_gold_rank": 78
+      },
+      "r3+qwen3.5-9b/r7": {
+        "gold_in_top10": false,
+        "first_gold_rank": null
+      }
+    }
+  }
+}

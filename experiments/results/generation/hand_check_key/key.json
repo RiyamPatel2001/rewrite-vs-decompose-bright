@@ -1,0 +1,242 @@
+{
+  "note": "Do not show to the hand checker.",
+  "items": [
+    {
+      "order": 1,
+      "query_id": "43",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 2,
+      "query_id": "55",
+      "condition": "A",
+      "judge_verdict": "CORRECT",
+      "judge_raw": "CORRECT"
+    },
+    {
+      "order": 3,
+      "query_id": "36",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 4,
+      "query_id": "8",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 5,
+      "query_id": "92",
+      "condition": "C",
+      "judge_verdict": "CORRECT",
+      "judge_raw": "CORRECT"
+    },
+    {
+      "order": 6,
+      "query_id": "36",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 7,
+      "query_id": "108",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 8,
+      "query_id": "105",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 9,
+      "query_id": "46",
+      "condition": "C",
+      "judge_verdict": "CORRECT",
+      "judge_raw": "CORRECT"
+    },
+    {
+      "order": 10,
+      "query_id": "79",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 11,
+      "query_id": "1",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 12,
+      "query_id": "0",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 13,
+      "query_id": "89",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 14,
+      "query_id": "81",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 15,
+      "query_id": "82",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 16,
+      "query_id": "116",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 17,
+      "query_id": "8",
+      "condition": "B",
+      "judge_verdict": "CORRECT",
+      "judge_raw": "CORRECT"
+    },
+    {
+      "order": 18,
+      "query_id": "108",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 19,
+      "query_id": "0",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 20,
+      "query_id": "55",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 21,
+      "query_id": "62",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 22,
+      "query_id": "74",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 23,
+      "query_id": "31",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 24,
+      "query_id": "45",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 25,
+      "query_id": "5",
+      "condition": "C",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 26,
+      "query_id": "75",
+      "condition": "A",
+      "judge_verdict": "CORRECT",
+      "judge_raw": "CORRECT"
+    },
+    {
+      "order": 27,
+      "query_id": "107",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 28,
+      "query_id": "46",
+      "condition": "A",
+      "judge_verdict": "CORRECT",
+      "judge_raw": "CORRECT"
+    },
+    {
+      "order": 29,
+      "query_id": "107",
+      "condition": "A",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    },
+    {
+      "order": 30,
+      "query_id": "53",
+      "condition": "B",
+      "judge_verdict": "INCORRECT",
+      "judge_raw": "INCORRECT"
+    }
+  ],
+  "metadata": {
+    "created_utc": "2026-12-13T22:09:49+00:00",
+    "git_commit": "04d3c340ee4de98dd4f7e375efd8378c09820326",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

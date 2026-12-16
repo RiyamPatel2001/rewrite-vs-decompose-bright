@@ -1,0 +1,31 @@
+[project]
+name = "codeqa-experiments"
+version = "0.1.0"
+description = "Retrieval experiments on BRIGHT LeetCode and StackOverflow"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "datasets>=5.2.0",
+    "gensim>=4.4.0",
+    "mlx-lm==0.32.2",
+    "pyserini>=2.5.0",
+    "pytrec-eval-terrier>=0.5.11",
+    "pyyaml>=6.0.4",
+    "scikit-learn==1.10.0",
+    "sentence-transformers>=6.3.0",
+]
+
+[tool.uv]
+# Scripts run as modules from the repo root; nothing is installed as a package.
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["experiments/tests"]
+pythonpath = ["."]
+markers = [
+    "data: needs the BRIGHT data in the local HF cache (run the download script first)",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

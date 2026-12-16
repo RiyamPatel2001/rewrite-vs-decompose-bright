@@ -1,0 +1,209 @@
+{
+  "config": "experiments/configs/failure_labelling.yaml",
+  "runs": {
+    "note": "See experiments/protocol.md, Failure labelling and its amendment. Disagreements are not edited.",
+    "files": {
+      "labels_round1.csv": {
+        "run": "A",
+        "annotator": "LLM",
+        "model_id": "claude-opus-5-5",
+        "environment": "Claude Code",
+        "queries": 60,
+        "isolation_from_key_enforced": false,
+        "copied_from": "experiments/results/failure_labelling/export/labels_round1.csv",
+        "sha256": "207ea59fdbec32f01eb0421f7d1fd02f2d8b6c5fd680c9f9d78d372be613db0a"
+      },
+      "labels_round2.csv": {
+        "annotator": "author",
+        "queries": 20,
+        "saw_model_labels": false,
+        "copied_from": "experiments/results/failure_labelling/export/labels_round2.csv",
+        "sha256": "00e2a71a3a5835bfeaf77ca2f1405df0c3b22097cff63c4fda57ebab8bce7fd4"
+      }
+    },
+    "runs_not_used": "llm_annotations/ is not used. There is no run B."
+  },
+  "validation": {
+    "labels_round1.csv": {
+      "rows": 60,
+      "errors": []
+    },
+    "labels_round2.csv": {
+      "rows": 20,
+      "errors": []
+    }
+  },
+  "agreement_author_vs_run_a": {
+    "primary_category": {
+      "all": {
+        "n": 20,
+        "agree": 14,
+        "percent_agreement": 0.7,
+        "cohen_kappa": 0.5667870036101084
+      },
+      "leetcode": {
+        "n": 10,
+        "agree": 9,
+        "percent_agreement": 0.9,
+        "cohen_kappa": 0.6153846153846154
+      },
+      "stackoverflow": {
+        "n": 10,
+        "agree": 5,
+        "percent_agreement": 0.5,
+        "cohen_kappa": 0.15254237288135597
+      }
+    },
+    "confusion_matrix": {
+      "rows": "run A",
+      "columns": "author",
+      "labels": [
+        "vocabulary mismatch",
+        "needs an algorithmic insight",
+        "doubtful gold label",
+        "duplicate or degenerate passage",
+        "under-specified query",
+        "other"
+      ],
+      "matrix": [
+        [
+          4,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "primary_category_counts": {
+    "run_a_60": {
+      "all": {
+        "vocabulary mismatch": 19,
+        "needs an algorithmic insight": 21,
+        "doubtful gold label": 17,
+        "duplicate or degenerate passage": 1,
+        "under-specified query": 0,
+        "other": 2
+      },
+      "leetcode": {
+        "vocabulary mismatch": 0,
+        "needs an algorithmic insight": 21,
+        "doubtful gold label": 9,
+        "duplicate or degenerate passage": 0,
+        "under-specified query": 0,
+        "other": 0
+      },
+      "stackoverflow": {
+        "vocabulary mismatch": 19,
+        "needs an algorithmic insight": 0,
+        "doubtful gold label": 8,
+        "duplicate or degenerate passage": 1,
+        "under-specified query": 0,
+        "other": 2
+      }
+    },
+    "run_a_on_author_20": {
+      "vocabulary mismatch": 7,
+      "needs an algorithmic insight": 8,
+      "doubtful gold label": 4,
+      "duplicate or degenerate passage": 0,
+      "under-specified query": 0,
+      "other": 1
+    },
+    "author_20": {
+      "all": {
+        "vocabulary mismatch": 5,
+        "needs an algorithmic insight": 9,
+        "doubtful gold label": 4,
+        "duplicate or degenerate passage": 2,
+        "under-specified query": 0,
+        "other": 0
+      },
+      "leetcode": {
+        "vocabulary mismatch": 0,
+        "needs an algorithmic insight": 9,
+        "doubtful gold label": 1,
+        "duplicate or degenerate passage": 0,
+        "under-specified query": 0,
+        "other": 0
+      },
+      "stackoverflow": {
+        "vocabulary mismatch": 5,
+        "needs an algorithmic insight": 0,
+        "doubtful gold label": 3,
+        "duplicate or degenerate passage": 2,
+        "under-specified query": 0,
+        "other": 0
+      }
+    }
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T22:40:55+00:00",
+    "git_commit": "6621d4228123438d61a504241958f7504d4d12eb",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

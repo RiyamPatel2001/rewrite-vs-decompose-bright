@@ -1,0 +1,844 @@
+{
+  "config_path": "experiments/configs/bright_data.yaml",
+  "revisions": {
+    "main": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "pre_2026_11_07": "3066d29c9651a576c8aba4832d249807b181ecae"
+  },
+  "passed": true,
+  "checks": {
+    "corpus_identical": true,
+    "query_ids_identical": true,
+    "query_text_identical": true,
+    "excluded_ids_identical": true,
+    "gold_answer_identical": true,
+    "all_gold_ids_in_corpus": true
+  },
+  "corpus": {
+    "main": {
+      "documents": 107081,
+      "sha256_ids_and_content": "13575731283e044dcd3b8a80502364c9e09285add21dd41c53713cc9239f778b"
+    },
+    "pre_2026_11_07": {
+      "documents": 107081,
+      "sha256_ids_and_content": "13575731283e044dcd3b8a80502364c9e09285add21dd41c53713cc9239f778b"
+    }
+  },
+  "summary": {
+    "queries": 117,
+    "queries_with_changed_gold": 13,
+    "gold_ids_total": {
+      "main": 569,
+      "pre_2026_11_07": 478
+    },
+    "gold_ids_added_in_main": 91,
+    "gold_ids_removed_in_main": 0
+  },
+  "gold_ids_per_query": {
+    "0": {
+      "main": 9,
+      "pre_2026_11_07": 9,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "1": {
+      "main": 4,
+      "pre_2026_11_07": 2,
+      "added_in_main": [
+        "Python_pandas_functions/DataFrame_93_4.txt",
+        "Python_pandas_functions/DataFrame_93_5.txt"
+      ],
+      "removed_in_main": []
+    },
+    "2": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "3": {
+      "main": 4,
+      "pre_2026_11_07": 2,
+      "added_in_main": [
+        "Python_pandas_functions/General_Function_5_1.txt",
+        "Python_pandas_functions/General_Function_5_2.txt"
+      ],
+      "removed_in_main": []
+    },
+    "4": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "5": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "6": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "7": {
+      "main": 4,
+      "pre_2026_11_07": 2,
+      "added_in_main": [
+        "Python_pandas_functions_with_style/Series_286_5.txt",
+        "Python_pandas_functions_with_style/Series_286_6.txt"
+      ],
+      "removed_in_main": []
+    },
+    "8": {
+      "main": 6,
+      "pre_2026_11_07": 6,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "9": {
+      "main": 2,
+      "pre_2026_11_07": 1,
+      "added_in_main": [
+        "more_polar_functions/Expression_63_25.txt"
+      ],
+      "removed_in_main": []
+    },
+    "10": {
+      "main": 14,
+      "pre_2026_11_07": 7,
+      "added_in_main": [
+        "Python_pandas_functions_with_style/DataFrame_74_4.txt",
+        "Python_pandas_functions_with_style/DataFrame_74_5.txt",
+        "Python_pandas_functions_with_style/DataFrame_74_6.txt",
+        "Python_pandas_functions_with_style/DataFrame_74_7.txt",
+        "Python_pandas_functions_with_style/DataFrame_98_4.txt",
+        "Python_pandas_functions_with_style/DataFrame_98_5.txt",
+        "Python_pandas_functions_with_style/DataFrame_98_6.txt"
+      ],
+      "removed_in_main": []
+    },
+    "11": {
+      "main": 2,
+      "pre_2026_11_07": 1,
+      "added_in_main": [
+        "Python_pandas_functions_with_style/GroupBy_78_4.txt"
+      ],
+      "removed_in_main": []
+    },
+    "12": {
+      "main": 117,
+      "pre_2026_11_07": 59,
+      "added_in_main": [
+        "TeleBot/TeleBot_2_0.txt",
+        "TeleBot/TeleBot_2_1.txt",
+        "TeleBot/TeleBot_2_10.txt",
+        "TeleBot/TeleBot_2_11.txt",
+        "TeleBot/TeleBot_2_12.txt",
+        "TeleBot/TeleBot_2_13.txt",
+        "TeleBot/TeleBot_2_14.txt",
+        "TeleBot/TeleBot_2_15.txt",
+        "TeleBot/TeleBot_2_16.txt",
+        "TeleBot/TeleBot_2_17.txt",
+        "TeleBot/TeleBot_2_18.txt",
+        "TeleBot/TeleBot_2_19.txt",
+        "TeleBot/TeleBot_2_2.txt",
+        "TeleBot/TeleBot_2_20.txt",
+        "TeleBot/TeleBot_2_21.txt",
+        "TeleBot/TeleBot_2_22.txt",
+        "TeleBot/TeleBot_2_23.txt",
+        "TeleBot/TeleBot_2_24.txt",
+        "TeleBot/TeleBot_2_25.txt",
+        "TeleBot/TeleBot_2_26.txt",
+        "TeleBot/TeleBot_2_27.txt",
+        "TeleBot/TeleBot_2_28.txt",
+        "TeleBot/TeleBot_2_29.txt",
+        "TeleBot/TeleBot_2_3.txt",
+        "TeleBot/TeleBot_2_30.txt",
+        "TeleBot/TeleBot_2_31.txt",
+        "TeleBot/TeleBot_2_32.txt",
+        "TeleBot/TeleBot_2_33.txt",
+        "TeleBot/TeleBot_2_34.txt",
+        "TeleBot/TeleBot_2_35.txt",
+        "TeleBot/TeleBot_2_36.txt",
+        "TeleBot/TeleBot_2_37.txt",
+        "TeleBot/TeleBot_2_38.txt",
+        "TeleBot/TeleBot_2_39.txt",
+        "TeleBot/TeleBot_2_4.txt",
+        "TeleBot/TeleBot_2_40.txt",
+        "TeleBot/TeleBot_2_41.txt",
+        "TeleBot/TeleBot_2_42.txt",
+        "TeleBot/TeleBot_2_43.txt",
+        "TeleBot/TeleBot_2_44.txt",
+        "TeleBot/TeleBot_2_45.txt",
+        "TeleBot/TeleBot_2_46.txt",
+        "TeleBot/TeleBot_2_47.txt",
+        "TeleBot/TeleBot_2_48.txt",
+        "TeleBot/TeleBot_2_49.txt",
+        "TeleBot/TeleBot_2_5.txt",
+        "TeleBot/TeleBot_2_50.txt",
+        "TeleBot/TeleBot_2_51.txt",
+        "TeleBot/TeleBot_2_52.txt",
+        "TeleBot/TeleBot_2_53.txt",
+        "TeleBot/TeleBot_2_54.txt",
+        "TeleBot/TeleBot_2_55.txt",
+        "TeleBot/TeleBot_2_56.txt",
+        "TeleBot/TeleBot_2_57.txt",
+        "TeleBot/TeleBot_2_6.txt",
+        "TeleBot/TeleBot_2_7.txt",
+        "TeleBot/TeleBot_2_8.txt",
+        "TeleBot/TeleBot_2_9.txt"
+      ],
+      "removed_in_main": []
+    },
+    "13": {
+      "main": 6,
+      "pre_2026_11_07": 3,
+      "added_in_main": [
+        "Python_pandas_functions_with_style/General_Function_27_0.txt",
+        "Python_pandas_functions_with_style/General_Function_27_1.txt",
+        "Python_pandas_functions_with_style/General_Function_27_2.txt"
+      ],
+      "removed_in_main": []
+    },
+    "14": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "15": {
+      "main": 4,
+      "pre_2026_11_07": 2,
+      "added_in_main": [
+        "Python_pandas_functions_with_style/DataFrame_148_4.txt",
+        "Python_pandas_functions_with_style/DataFrame_148_5.txt"
+      ],
+      "removed_in_main": []
+    },
+    "16": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "17": {
+      "main": 4,
+      "pre_2026_11_07": 4,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "18": {
+      "main": 9,
+      "pre_2026_11_07": 9,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "19": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "20": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "21": {
+      "main": 6,
+      "pre_2026_11_07": 6,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "22": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "23": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "24": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "25": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "26": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "27": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "28": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "29": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "30": {
+      "main": 13,
+      "pre_2026_11_07": 13,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "31": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "32": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "33": {
+      "main": 9,
+      "pre_2026_11_07": 9,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "34": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "35": {
+      "main": 13,
+      "pre_2026_11_07": 13,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "36": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "37": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "38": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "39": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "40": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "41": {
+      "main": 11,
+      "pre_2026_11_07": 11,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "42": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "43": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "44": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "45": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "46": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "47": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "48": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "49": {
+      "main": 20,
+      "pre_2026_11_07": 20,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "50": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "51": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "52": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "53": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "54": {
+      "main": 6,
+      "pre_2026_11_07": 6,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "55": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "56": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "57": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "58": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "59": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "60": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "61": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "62": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "63": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "64": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "65": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "66": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "67": {
+      "main": 4,
+      "pre_2026_11_07": 4,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "68": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "69": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "70": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "71": {
+      "main": 33,
+      "pre_2026_11_07": 33,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "72": {
+      "main": 4,
+      "pre_2026_11_07": 4,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "73": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "74": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "75": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "76": {
+      "main": 5,
+      "pre_2026_11_07": 3,
+      "added_in_main": [
+        "R_base_all/R_base_all_416_0.txt",
+        "R_base_all/R_base_all_416_1.txt"
+      ],
+      "removed_in_main": []
+    },
+    "77": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "78": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "79": {
+      "main": 4,
+      "pre_2026_11_07": 4,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "80": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "81": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "82": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "83": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "84": {
+      "main": 6,
+      "pre_2026_11_07": 6,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "85": {
+      "main": 7,
+      "pre_2026_11_07": 7,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "86": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "87": {
+      "main": 4,
+      "pre_2026_11_07": 4,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "88": {
+      "main": 4,
+      "pre_2026_11_07": 4,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "89": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "90": {
+      "main": 6,
+      "pre_2026_11_07": 3,
+      "added_in_main": [
+        "R_base_tools/R_base_all_207_0.txt",
+        "R_base_tools/R_base_all_404_0.txt",
+        "R_base_tools/R_base_all_404_1.txt"
+      ],
+      "removed_in_main": []
+    },
+    "91": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "92": {
+      "main": 10,
+      "pre_2026_11_07": 5,
+      "added_in_main": [
+        "R_base_tools/R_base_all_295_0.txt",
+        "R_base_tools/R_base_all_295_1.txt",
+        "R_base_tools/R_base_all_351_0.txt",
+        "R_base_tools/R_base_all_351_1.txt",
+        "R_base_tools/R_base_all_351_2.txt"
+      ],
+      "removed_in_main": []
+    },
+    "93": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "94": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "95": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "96": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "97": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "98": {
+      "main": 9,
+      "pre_2026_11_07": 9,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "99": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "100": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "101": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "102": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "103": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "104": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "105": {
+      "main": 5,
+      "pre_2026_11_07": 5,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "106": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "107": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "108": {
+      "main": 9,
+      "pre_2026_11_07": 9,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "109": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "110": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "111": {
+      "main": 19,
+      "pre_2026_11_07": 19,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "112": {
+      "main": 15,
+      "pre_2026_11_07": 15,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "113": {
+      "main": 1,
+      "pre_2026_11_07": 1,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "114": {
+      "main": 3,
+      "pre_2026_11_07": 3,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "115": {
+      "main": 2,
+      "pre_2026_11_07": 2,
+      "added_in_main": [],
+      "removed_in_main": []
+    },
+    "116": {
+      "main": 6,
+      "pre_2026_11_07": 3,
+      "added_in_main": [
+        "R_base_tools/R_base_all_351_0.txt",
+        "R_base_tools/R_base_all_351_1.txt",
+        "R_base_tools/R_base_all_351_2.txt"
+      ],
+      "removed_in_main": []
+    }
+  }
+}

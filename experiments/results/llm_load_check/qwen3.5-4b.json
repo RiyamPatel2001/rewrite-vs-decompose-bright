@@ -1,0 +1,91 @@
+{
+  "model": "qwen3.5-4b",
+  "model_config": {
+    "repo": "mlx-community/Qwen3.5-4B-MLX-4bit",
+    "revision": "32f3e8ecf65426fc3306969496342d504bfa13f3",
+    "upstream_repo": "Qwen/Qwen3.5-4B",
+    "upstream_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  },
+  "prompt": "Write a Python function that returns the second largest distinct value in a list of integers, or None if there is no such value. Reply with only the code.",
+  "checks": {
+    "mlx-lm qwen3_5 model class (strict load)": true,
+    "no vision weights in loaded model": true,
+    "same token ids as upstream on sample strings": true,
+    "same vocabulary (incl. added tokens) as upstream": true,
+    "same chat-template prompt ids as upstream": true,
+    "prompt ends with empty think block": true,
+    "no reasoning text or think tags in output": true,
+    "greedy output identical across two runs": true
+  },
+  "load": {
+    "load_s": 0.914348250022158,
+    "model_class": "mlx_lm.models.qwen3_5.Model",
+    "num_parameter_arrays": 924,
+    "peak_memory_gb_after_load": 2.367528456,
+    "quantization": 4
+  },
+  "tokenizer": {
+    "sample_strings": 8,
+    "mismatched": [],
+    "vocab_size": 248077,
+    "upstream_vocab_size": 248077,
+    "eos_token_ids": [
+      248046
+    ]
+  },
+  "prompt_rendered_tail": "e. Reply with only the code.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "generation": [
+    {
+      "text": "def second_largest_distinct(nums):\n    if len(nums) < 2:\n        return None\n    unique_nums = set(nums)\n    if len(unique_nums) < 2:\n        return None\n    sorted_unique = sorted(unique_nums, reverse=True)\n    return sorted_unique[1]",
+      "finish_reason": "stop",
+      "prompt_tokens": 44,
+      "prompt_tps": 515.3509703633207,
+      "generation_tokens": 66,
+      "generation_tps": 48.76525390660265,
+      "peak_memory_gb": 2.575116807
+    },
+    {
+      "text": "def second_largest_distinct(nums):\n    if len(nums) < 2:\n        return None\n    unique_nums = set(nums)\n    if len(unique_nums) < 2:\n        return None\n    sorted_unique = sorted(unique_nums, reverse=True)\n    return sorted_unique[1]",
+      "finish_reason": "stop",
+      "prompt_tokens": 44,
+      "prompt_tps": 657.2821323788746,
+      "generation_tokens": 66,
+      "generation_tps": 48.672674054372266,
+      "peak_memory_gb": 2.575252396
+    }
+  ],
+  "peak_memory_gb": 2.575252396,
+  "peak_rss_gb": 2.99969482421875,
+  "metadata": {
+    "created_utc": "2026-12-12T16:08:51+00:00",
+    "git_commit": "a2c8c39e48ab4cdfd57f272b4649ca105c84c4eb",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.27.1"
+    }
+  }
+}

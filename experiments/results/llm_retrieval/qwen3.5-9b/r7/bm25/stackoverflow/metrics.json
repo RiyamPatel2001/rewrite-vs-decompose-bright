@@ -1,0 +1,2145 @@
+{
+  "config": {
+    "llm_retrieval": {
+      "name": "llm_retrieval",
+      "data_config": "experiments/configs/bright_data.yaml",
+      "bm25_config": "experiments/configs/bm25.yaml",
+      "sbert_config": "experiments/configs/sbert.yaml",
+      "queries_dir": "experiments/results/queries",
+      "query_runs": {
+        "flan-t5-base": [
+          "r4"
+        ],
+        "qwen3.5-4b": [
+          "r5",
+          "r5b",
+          "r6",
+          "r7"
+        ],
+        "qwen3.5-9b": [
+          "r5",
+          "r5b",
+          "r6",
+          "r7"
+        ]
+      },
+      "multi_methods": [
+        "r6",
+        "r7"
+      ],
+      "rrf_k": 60,
+      "top_k": 100,
+      "retrievers": [
+        "bm25",
+        "sbert",
+        "fused"
+      ],
+      "exploratory_nonum": {
+        "domains": [
+          "leetcode"
+        ],
+        "methods": [
+          "r5",
+          "r5b",
+          "r7"
+        ],
+        "pattern": "(?i)leetcode\\s*(problem\\s*)?#?\\s*\\d+"
+      },
+      "r3_check": {
+        "bm25": "experiments/results/bm25",
+        "sbert": "experiments/results/sbert",
+        "fused": "experiments/results/rrf_bm25_sbert"
+      },
+      "output_dir": "experiments/results/llm_retrieval",
+      "analysis": {
+        "output_dir": "experiments/results/llm_analysis",
+        "primary_model": "qwen3.5-4b",
+        "sensitivity_models": [
+          "qwen3.5-9b"
+        ],
+        "metric": "nDCG@10",
+        "bootstrap": {
+          "resamples": 10000,
+          "seed": 0,
+          "ci": 95
+        },
+        "router": {
+          "folds": 5,
+          "seed": 0,
+          "feature_sets": {
+            "S": [
+              "query_words",
+              "bm25_score_gap",
+              "sbert_score_gap"
+            ],
+            "S+A": [
+              "query_words",
+              "bm25_score_gap",
+              "sbert_score_gap",
+              "bm25_sbert_top10_overlap"
+            ],
+            "S+A+B": [
+              "query_words",
+              "bm25_score_gap",
+              "sbert_score_gap",
+              "bm25_sbert_top10_overlap",
+              "r5_r5b_fused_top10_overlap"
+            ]
+          }
+        }
+      }
+    },
+    "data": {
+      "dataset": "xlangai/BRIGHT",
+      "revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+      "domains": {
+        "leetcode": {
+          "expected_queries": 142,
+          "expected_documents": 413932,
+          "expected_gold_ids": {
+            "main": 262
+          }
+        },
+        "stackoverflow": {
+          "expected_queries": 117,
+          "expected_documents": 107081,
+          "expected_gold_ids": {
+            "main": 569,
+            "pre_2026_11_07": 478
+          }
+        }
+      },
+      "extra_label_revisions": {
+        "stackoverflow": {
+          "pre_2026_11_07": "3066d29c9651a576c8aba4832d249807b181ecae"
+        }
+      },
+      "report_path": "experiments/results/data_check/bright_counts.json"
+    },
+    "bm25": {
+      "name": "bm25_bright",
+      "data_config": "experiments/configs/bright_data.yaml",
+      "retriever": {
+        "analyzer": "pyserini analysis.get_lucene_analyzer() defaults (en, porter stemming, stopwords)",
+        "model": "gensim LuceneBM25Model, applied to documents and to the query",
+        "index": "gensim SparseMatrixSimilarity, normalize_queries=False, normalize_documents=False",
+        "k1": 0.9,
+        "b": 0.4,
+        "query_field": "query"
+      },
+      "top_k": 100,
+      "output_dir": "experiments/results/bm25",
+      "published_ndcg_at_10": {
+        "leetcode": 24.4,
+        "stackoverflow": 18.4
+      }
+    },
+    "sbert": {
+      "name": "sbert_bright",
+      "data_config": "experiments/configs/bright_data.yaml",
+      "model": {
+        "id": "sentence-transformers/all-mpnet-base-v2",
+        "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+        "max_seq_length": 384,
+        "dim": 768
+      },
+      "encode": {
+        "device": "mps",
+        "batch_size": 128,
+        "normalize_embeddings": true,
+        "instruction": "none",
+        "seed": 0
+      },
+      "similarity": "sklearn cosine_similarity",
+      "shard_size": 12800,
+      "cache_root": "~/research/codeqa/.cache/embeddings/sbert",
+      "cache_verify": {
+        "sample_size": 512,
+        "seed": 0,
+        "max_abs_diff": 0.001
+      },
+      "top_k": 100,
+      "output_dir": "experiments/results/sbert",
+      "timing": {
+        "sample_size": 1000,
+        "seed": 0
+      },
+      "published_ndcg_at_10": {
+        "leetcode": 26.4,
+        "stackoverflow": 11.0
+      }
+    },
+    "domain": "stackoverflow",
+    "model": "qwen3.5-9b",
+    "method": "r7",
+    "retriever": "bm25",
+    "config_path": "experiments/configs/llm_retrieval.yaml",
+    "query_file": {
+      "file": "experiments/results/queries/qwen3.5-9b/r7/stackoverflow.jsonl",
+      "sha256": "e75c8264335084b491af49bc2998d6bf22fa964d3839d9b73e5d06a009634ce1",
+      "config_hash": "8ac85791bf42154fdbb10358c8afa11f7426d475b06ee3e42da9456c4dbf5a5f",
+      "generated_at_commit": "d545f070a1619807119a9857f92b6ce6d9e6add1"
+    }
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T18:52:44+00:00",
+    "git_commit": "579e8e9c9933c4d7bd56e7159aac481b826406d4",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  },
+  "metrics": {
+    "stackoverflow": {
+      "label_sets": {
+        "main": {
+          "num_queries": 117,
+          "mean": {
+            "nDCG@10": 0.2153088108001596,
+            "Recall@1": 0.08136152346678664,
+            "Recall@5": 0.19029827322674825,
+            "Recall@10": 0.2472503579791029,
+            "Recall@25": 0.38038158922099535,
+            "Recall@100": 0.5909810762037483
+          },
+          "per_query": {
+            "0": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "1": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.5
+            },
+            "2": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "3": {
+              "nDCG@10": 0.2532778777010656,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "4": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "5": {
+              "nDCG@10": 0.3065735963827292,
+              "Recall@1": 0.0,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "6": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "7": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "8": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "9": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "10": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.14285714285714285,
+              "Recall@100": 0.14285714285714285
+            },
+            "11": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "12": {
+              "nDCG@10": 0.5372903784169164,
+              "Recall@1": 0.0,
+              "Recall@5": 0.02564102564102564,
+              "Recall@10": 0.05128205128205128,
+              "Recall@25": 0.11965811965811966,
+              "Recall@100": 0.46153846153846156
+            },
+            "13": {
+              "nDCG@10": 0.26836379988737025,
+              "Recall@1": 0.0,
+              "Recall@5": 0.3333333333333333,
+              "Recall@10": 0.3333333333333333,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.3333333333333333
+            },
+            "14": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "15": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "16": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "17": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "18": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.1111111111111111,
+              "Recall@100": 0.5555555555555556
+            },
+            "19": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "20": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "21": {
+              "nDCG@10": 0.6920165406831017,
+              "Recall@1": 0.16666666666666666,
+              "Recall@5": 0.5,
+              "Recall@10": 0.6666666666666666,
+              "Recall@25": 0.8333333333333334,
+              "Recall@100": 1.0
+            },
+            "22": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.2
+            },
+            "23": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "24": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "25": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "26": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "27": {
+              "nDCG@10": 0.42177340954886444,
+              "Recall@1": 0.0,
+              "Recall@5": 0.5,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "28": {
+              "nDCG@10": 0.6978817289434457,
+              "Recall@1": 0.0,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "29": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "30": {
+              "nDCG@10": 0.13886244387355454,
+              "Recall@1": 0.0,
+              "Recall@5": 0.07692307692307693,
+              "Recall@10": 0.07692307692307693,
+              "Recall@25": 0.07692307692307693,
+              "Recall@100": 0.15384615384615385
+            },
+            "31": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.6666666666666666
+            },
+            "32": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "33": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.2222222222222222
+            },
+            "34": {
+              "nDCG@10": 0.6309297535714575,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "35": {
+              "nDCG@10": 0.14465249243306436,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.15384615384615385,
+              "Recall@25": 0.23076923076923078,
+              "Recall@100": 0.46153846153846156
+            },
+            "36": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "37": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "38": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "39": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "40": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "41": {
+              "nDCG@10": 0.1610425878239398,
+              "Recall@1": 0.0,
+              "Recall@5": 0.09090909090909091,
+              "Recall@10": 0.18181818181818182,
+              "Recall@25": 0.5454545454545454,
+              "Recall@100": 1.0
+            },
+            "42": {
+              "nDCG@10": 0.6871475159848289,
+              "Recall@1": 0.0,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "43": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.4,
+              "Recall@100": 0.8
+            },
+            "44": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.6666666666666666
+            },
+            "45": {
+              "nDCG@10": 0.2640681225725909,
+              "Recall@1": 0.0,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "46": {
+              "nDCG@10": 0.3333333333333333,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "47": {
+              "nDCG@10": 0.5012658353418871,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "48": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "49": {
+              "nDCG@10": 0.587550286357109,
+              "Recall@1": 0.05,
+              "Recall@5": 0.1,
+              "Recall@10": 0.3,
+              "Recall@25": 0.4,
+              "Recall@100": 0.65
+            },
+            "50": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "51": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "52": {
+              "nDCG@10": 0.7426050123677904,
+              "Recall@1": 0.2,
+              "Recall@5": 0.4,
+              "Recall@10": 0.8,
+              "Recall@25": 0.8,
+              "Recall@100": 1.0
+            },
+            "53": {
+              "nDCG@10": 0.7653606369886217,
+              "Recall@1": 0.3333333333333333,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 0.6666666666666666,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "54": {
+              "nDCG@10": 0.10778915452451093,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.16666666666666666,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.6666666666666666
+            },
+            "55": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "56": {
+              "nDCG@10": 0.4703652827859579,
+              "Recall@1": 0.2,
+              "Recall@5": 0.4,
+              "Recall@10": 0.4,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "57": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "58": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "59": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "60": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "61": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "62": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "63": {
+              "nDCG@10": 0.38685280723454163,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "64": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "65": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "66": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "67": {
+              "nDCG@10": 0.5032251913410369,
+              "Recall@1": 0.25,
+              "Recall@5": 0.25,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "68": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "69": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "70": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "71": {
+              "nDCG@10": 0.4393885407921626,
+              "Recall@1": 0.0,
+              "Recall@5": 0.06060606060606061,
+              "Recall@10": 0.15151515151515152,
+              "Recall@25": 0.48484848484848486,
+              "Recall@100": 0.5757575757575758
+            },
+            "72": {
+              "nDCG@10": 0.9493885684853097,
+              "Recall@1": 0.25,
+              "Recall@5": 0.75,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "73": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "74": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "75": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "76": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "77": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "78": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "79": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.25
+            },
+            "80": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.5
+            },
+            "81": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "82": {
+              "nDCG@10": 0.5706417189553201,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "83": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "84": {
+              "nDCG@10": 0.892210845475489,
+              "Recall@1": 0.16666666666666666,
+              "Recall@5": 0.8333333333333334,
+              "Recall@10": 0.8333333333333334,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "85": {
+              "nDCG@10": 0.17108252373753102,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.2857142857142857,
+              "Recall@25": 0.2857142857142857,
+              "Recall@100": 0.8571428571428571
+            },
+            "86": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "87": {
+              "nDCG@10": 0.15101961822780524,
+              "Recall@1": 0.0,
+              "Recall@5": 0.25,
+              "Recall@10": 0.25,
+              "Recall@25": 0.75,
+              "Recall@100": 0.75
+            },
+            "88": {
+              "nDCG@10": 0.9058653015743079,
+              "Recall@1": 0.25,
+              "Recall@5": 0.5,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "89": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "90": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "91": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "92": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.4
+            },
+            "93": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "94": {
+              "nDCG@10": 0.23463936301137822,
+              "Recall@1": 0.0,
+              "Recall@5": 0.3333333333333333,
+              "Recall@10": 0.3333333333333333,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.6666666666666666
+            },
+            "95": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "96": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.3333333333333333
+            },
+            "97": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "98": {
+              "nDCG@10": 0.2084508053262215,
+              "Recall@1": 0.0,
+              "Recall@5": 0.2222222222222222,
+              "Recall@10": 0.2222222222222222,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.5555555555555556
+            },
+            "99": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "100": {
+              "nDCG@10": 0.17723928678404774,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "101": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.5
+            },
+            "102": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "103": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "104": {
+              "nDCG@10": 0.20438239758848611,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "105": {
+              "nDCG@10": 0.6739577727076379,
+              "Recall@1": 0.2,
+              "Recall@5": 0.4,
+              "Recall@10": 0.6,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "106": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "107": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "108": {
+              "nDCG@10": 0.4411972287747665,
+              "Recall@1": 0.0,
+              "Recall@5": 0.3333333333333333,
+              "Recall@10": 0.4444444444444444,
+              "Recall@25": 0.8888888888888888,
+              "Recall@100": 1.0
+            },
+            "109": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "110": {
+              "nDCG@10": 0.6309297535714575,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "111": {
+              "nDCG@10": 0.45186484096594276,
+              "Recall@1": 0.05263157894736842,
+              "Recall@5": 0.10526315789473684,
+              "Recall@10": 0.21052631578947367,
+              "Recall@25": 0.3684210526315789,
+              "Recall@100": 0.8421052631578947
+            },
+            "112": {
+              "nDCG@10": 0.33013764944712026,
+              "Recall@1": 0.06666666666666667,
+              "Recall@5": 0.13333333333333333,
+              "Recall@10": 0.13333333333333333,
+              "Recall@25": 0.4,
+              "Recall@100": 0.6
+            },
+            "113": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "114": {
+              "nDCG@10": 0.7039180890341347,
+              "Recall@1": 0.3333333333333333,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 0.6666666666666666,
+              "Recall@25": 0.6666666666666666,
+              "Recall@100": 0.6666666666666666
+            },
+            "115": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "116": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.16666666666666666
+            }
+          }
+        },
+        "pre_2026_11_07": {
+          "num_queries": 117,
+          "mean": {
+            "nDCG@10": 0.21203745968127116,
+            "Recall@1": 0.08136152346678664,
+            "Recall@5": 0.19036884826472877,
+            "Recall@10": 0.2472466435034197,
+            "Recall@25": 0.380372922111068,
+            "Recall@100": 0.5895231444980982
+          },
+          "per_query": {
+            "0": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "1": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.5
+            },
+            "2": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "3": {
+              "nDCG@10": 0.20438239758848611,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "4": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "5": {
+              "nDCG@10": 0.3065735963827292,
+              "Recall@1": 0.0,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "6": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "7": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "8": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "9": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "10": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.14285714285714285,
+              "Recall@100": 0.14285714285714285
+            },
+            "11": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "12": {
+              "nDCG@10": 0.29025978496956456,
+              "Recall@1": 0.0,
+              "Recall@5": 0.03389830508474576,
+              "Recall@10": 0.05084745762711865,
+              "Recall@25": 0.11864406779661017,
+              "Recall@100": 0.4576271186440678
+            },
+            "13": {
+              "nDCG@10": 0.18154179253735267,
+              "Recall@1": 0.0,
+              "Recall@5": 0.3333333333333333,
+              "Recall@10": 0.3333333333333333,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.3333333333333333
+            },
+            "14": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "15": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "16": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "17": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "18": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.1111111111111111,
+              "Recall@100": 0.5555555555555556
+            },
+            "19": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "20": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "21": {
+              "nDCG@10": 0.6920165406831017,
+              "Recall@1": 0.16666666666666666,
+              "Recall@5": 0.5,
+              "Recall@10": 0.6666666666666666,
+              "Recall@25": 0.8333333333333334,
+              "Recall@100": 1.0
+            },
+            "22": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.2
+            },
+            "23": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "24": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "25": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "26": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "27": {
+              "nDCG@10": 0.42177340954886444,
+              "Recall@1": 0.0,
+              "Recall@5": 0.5,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "28": {
+              "nDCG@10": 0.6978817289434457,
+              "Recall@1": 0.0,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "29": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "30": {
+              "nDCG@10": 0.13886244387355454,
+              "Recall@1": 0.0,
+              "Recall@5": 0.07692307692307693,
+              "Recall@10": 0.07692307692307693,
+              "Recall@25": 0.07692307692307693,
+              "Recall@100": 0.15384615384615385
+            },
+            "31": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.6666666666666666
+            },
+            "32": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "33": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.2222222222222222
+            },
+            "34": {
+              "nDCG@10": 0.6309297535714575,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "35": {
+              "nDCG@10": 0.14465249243306436,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.15384615384615385,
+              "Recall@25": 0.23076923076923078,
+              "Recall@100": 0.46153846153846156
+            },
+            "36": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "37": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "38": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "39": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "40": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "41": {
+              "nDCG@10": 0.1610425878239398,
+              "Recall@1": 0.0,
+              "Recall@5": 0.09090909090909091,
+              "Recall@10": 0.18181818181818182,
+              "Recall@25": 0.5454545454545454,
+              "Recall@100": 1.0
+            },
+            "42": {
+              "nDCG@10": 0.6871475159848289,
+              "Recall@1": 0.0,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "43": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.4,
+              "Recall@100": 0.8
+            },
+            "44": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.6666666666666666
+            },
+            "45": {
+              "nDCG@10": 0.2640681225725909,
+              "Recall@1": 0.0,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "46": {
+              "nDCG@10": 0.3333333333333333,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "47": {
+              "nDCG@10": 0.5012658353418871,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "48": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "49": {
+              "nDCG@10": 0.587550286357109,
+              "Recall@1": 0.05,
+              "Recall@5": 0.1,
+              "Recall@10": 0.3,
+              "Recall@25": 0.4,
+              "Recall@100": 0.65
+            },
+            "50": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "51": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "52": {
+              "nDCG@10": 0.7426050123677904,
+              "Recall@1": 0.2,
+              "Recall@5": 0.4,
+              "Recall@10": 0.8,
+              "Recall@25": 0.8,
+              "Recall@100": 1.0
+            },
+            "53": {
+              "nDCG@10": 0.7653606369886217,
+              "Recall@1": 0.3333333333333333,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 0.6666666666666666,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "54": {
+              "nDCG@10": 0.10778915452451093,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.16666666666666666,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.6666666666666666
+            },
+            "55": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "56": {
+              "nDCG@10": 0.4703652827859579,
+              "Recall@1": 0.2,
+              "Recall@5": 0.4,
+              "Recall@10": 0.4,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "57": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "58": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "59": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "60": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "61": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "62": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "63": {
+              "nDCG@10": 0.38685280723454163,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "64": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "65": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "66": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "67": {
+              "nDCG@10": 0.5032251913410369,
+              "Recall@1": 0.25,
+              "Recall@5": 0.25,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "68": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "69": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "70": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "71": {
+              "nDCG@10": 0.4393885407921626,
+              "Recall@1": 0.0,
+              "Recall@5": 0.06060606060606061,
+              "Recall@10": 0.15151515151515152,
+              "Recall@25": 0.48484848484848486,
+              "Recall@100": 0.5757575757575758
+            },
+            "72": {
+              "nDCG@10": 0.9493885684853097,
+              "Recall@1": 0.25,
+              "Recall@5": 0.75,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "73": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "74": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "75": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "76": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "77": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "78": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "79": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.25
+            },
+            "80": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.5
+            },
+            "81": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "82": {
+              "nDCG@10": 0.5706417189553201,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "83": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "84": {
+              "nDCG@10": 0.892210845475489,
+              "Recall@1": 0.16666666666666666,
+              "Recall@5": 0.8333333333333334,
+              "Recall@10": 0.8333333333333334,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "85": {
+              "nDCG@10": 0.17108252373753102,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.2857142857142857,
+              "Recall@25": 0.2857142857142857,
+              "Recall@100": 0.8571428571428571
+            },
+            "86": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "87": {
+              "nDCG@10": 0.15101961822780524,
+              "Recall@1": 0.0,
+              "Recall@5": 0.25,
+              "Recall@10": 0.25,
+              "Recall@25": 0.75,
+              "Recall@100": 0.75
+            },
+            "88": {
+              "nDCG@10": 0.9058653015743079,
+              "Recall@1": 0.25,
+              "Recall@5": 0.5,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "89": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "90": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "91": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "92": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.4
+            },
+            "93": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "94": {
+              "nDCG@10": 0.23463936301137822,
+              "Recall@1": 0.0,
+              "Recall@5": 0.3333333333333333,
+              "Recall@10": 0.3333333333333333,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.6666666666666666
+            },
+            "95": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "96": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.3333333333333333
+            },
+            "97": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "98": {
+              "nDCG@10": 0.2084508053262215,
+              "Recall@1": 0.0,
+              "Recall@5": 0.2222222222222222,
+              "Recall@10": 0.2222222222222222,
+              "Recall@25": 0.3333333333333333,
+              "Recall@100": 0.5555555555555556
+            },
+            "99": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "100": {
+              "nDCG@10": 0.17723928678404774,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "101": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.5
+            },
+            "102": {
+              "nDCG@10": 0.6131471927654584,
+              "Recall@1": 0.5,
+              "Recall@5": 0.5,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "103": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "104": {
+              "nDCG@10": 0.20438239758848611,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.5,
+              "Recall@25": 0.5,
+              "Recall@100": 0.5
+            },
+            "105": {
+              "nDCG@10": 0.6739577727076379,
+              "Recall@1": 0.2,
+              "Recall@5": 0.4,
+              "Recall@10": 0.6,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "106": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.5,
+              "Recall@100": 1.0
+            },
+            "107": {
+              "nDCG@10": 1.0,
+              "Recall@1": 1.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "108": {
+              "nDCG@10": 0.4411972287747665,
+              "Recall@1": 0.0,
+              "Recall@5": 0.3333333333333333,
+              "Recall@10": 0.4444444444444444,
+              "Recall@25": 0.8888888888888888,
+              "Recall@100": 1.0
+            },
+            "109": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "110": {
+              "nDCG@10": 0.6309297535714575,
+              "Recall@1": 0.0,
+              "Recall@5": 1.0,
+              "Recall@10": 1.0,
+              "Recall@25": 1.0,
+              "Recall@100": 1.0
+            },
+            "111": {
+              "nDCG@10": 0.45186484096594276,
+              "Recall@1": 0.05263157894736842,
+              "Recall@5": 0.10526315789473684,
+              "Recall@10": 0.21052631578947367,
+              "Recall@25": 0.3684210526315789,
+              "Recall@100": 0.8421052631578947
+            },
+            "112": {
+              "nDCG@10": 0.33013764944712026,
+              "Recall@1": 0.06666666666666667,
+              "Recall@5": 0.13333333333333333,
+              "Recall@10": 0.13333333333333333,
+              "Recall@25": 0.4,
+              "Recall@100": 0.6
+            },
+            "113": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 1.0
+            },
+            "114": {
+              "nDCG@10": 0.7039180890341347,
+              "Recall@1": 0.3333333333333333,
+              "Recall@5": 0.6666666666666666,
+              "Recall@10": 0.6666666666666666,
+              "Recall@25": 0.6666666666666666,
+              "Recall@100": 0.6666666666666666
+            },
+            "115": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            },
+            "116": {
+              "nDCG@10": 0.0,
+              "Recall@1": 0.0,
+              "Recall@5": 0.0,
+              "Recall@10": 0.0,
+              "Recall@25": 0.0,
+              "Recall@100": 0.0
+            }
+          }
+        }
+      },
+      "data_sources": {
+        "corpus": {
+          "dataset": "xlangai/BRIGHT",
+          "file": "documents/stackoverflow-00000-of-00001.parquet",
+          "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+          "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+          "file_sha256": "d54559692f925666c3c6b1d33a696a64ef324cf5aaeff9d6f4d11fba5cd5ac8b"
+        },
+        "labels": {
+          "main": {
+            "dataset": "xlangai/BRIGHT",
+            "file": "examples/stackoverflow-00000-of-00001.parquet",
+            "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+            "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+            "file_sha256": "620ce4a28ed2e53376d01518ebc9d58b064322023e0583fbf8e4252c37533869"
+          },
+          "pre_2026_11_07": {
+            "dataset": "xlangai/BRIGHT",
+            "file": "examples/stackoverflow-00000-of-00001.parquet",
+            "requested_revision": "3066d29c9651a576c8aba4832d249807b181ecae",
+            "resolved_revision": "3066d29c9651a576c8aba4832d249807b181ecae",
+            "file_sha256": "97d417ba449ef70c9c9ae2937e9df106654a2554ce1533b090cb64b998a077e1"
+          }
+        },
+        "gold_ids_total": {
+          "main": 569,
+          "pre_2026_11_07": 478
+        }
+      },
+      "nonum": null
+    }
+  }
+}

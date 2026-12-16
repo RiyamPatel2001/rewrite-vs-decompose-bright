@@ -1,0 +1,151 @@
+{
+  "created_utc": "2026-12-12T04:47:16+00:00",
+  "config_path": "experiments/configs/bright_data.yaml",
+  "config": {
+    "dataset": "xlangai/BRIGHT",
+    "revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "domains": {
+      "leetcode": {
+        "expected_queries": 142,
+        "expected_documents": 413932
+      },
+      "stackoverflow": {
+        "expected_queries": 117,
+        "expected_documents": 107081
+      }
+    },
+    "report_path": "experiments/results/data_check/bright_counts.json"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "datasets": "5.2.0",
+    "huggingface-hub": "2.7.0",
+    "pyarrow": "26.0.1"
+  },
+  "passed": true,
+  "domains": {
+    "leetcode": {
+      "passed": true,
+      "checks": {
+        "query_count": {
+          "expected": 142,
+          "observed": 142,
+          "passed": true
+        },
+        "document_count": {
+          "expected": 413932,
+          "observed": 413932,
+          "passed": true
+        },
+        "unique_query_ids": {
+          "expected": 142,
+          "observed": 142,
+          "passed": true
+        },
+        "unique_document_ids": {
+          "expected": 413932,
+          "observed": 413932,
+          "passed": true
+        },
+        "queries_without_gold": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        },
+        "gold_ids_missing_from_corpus": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        },
+        "excluded_ids_missing_from_corpus": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        },
+        "gold_ids_also_excluded": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        }
+      },
+      "info": {
+        "gold_ids_total": 262,
+        "gold_ids_per_query_mean": 1.845,
+        "queries_with_excluded_ids": 142,
+        "excluded_ids_total": 33485,
+        "queries_with_gold_answer": 0,
+        "duplicate_content": {
+          "unique_contents": 413932,
+          "duplicate_groups": 0,
+          "documents_in_duplicate_groups": 0,
+          "redundant_documents": 0,
+          "largest_group_size": 0,
+          "gold_pairs_with_unlabelled_exact_copy": 0,
+          "queries_with_unlabelled_exact_copy_of_gold": 0
+        }
+      }
+    },
+    "stackoverflow": {
+      "passed": true,
+      "checks": {
+        "query_count": {
+          "expected": 117,
+          "observed": 117,
+          "passed": true
+        },
+        "document_count": {
+          "expected": 107081,
+          "observed": 107081,
+          "passed": true
+        },
+        "unique_query_ids": {
+          "expected": 117,
+          "observed": 117,
+          "passed": true
+        },
+        "unique_document_ids": {
+          "expected": 107081,
+          "observed": 107081,
+          "passed": true
+        },
+        "queries_without_gold": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        },
+        "gold_ids_missing_from_corpus": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        },
+        "excluded_ids_missing_from_corpus": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        },
+        "gold_ids_also_excluded": {
+          "expected": 0,
+          "observed": 0,
+          "passed": true
+        }
+      },
+      "info": {
+        "gold_ids_total": 569,
+        "gold_ids_per_query_mean": 4.863,
+        "queries_with_excluded_ids": 0,
+        "excluded_ids_total": 0,
+        "queries_with_gold_answer": 117,
+        "duplicate_content": {
+          "unique_contents": 66375,
+          "duplicate_groups": 10560,
+          "documents_in_duplicate_groups": 51266,
+          "redundant_documents": 40706,
+          "largest_group_size": 673,
+          "gold_pairs_with_unlabelled_exact_copy": 6,
+          "queries_with_unlabelled_exact_copy_of_gold": 2
+        }
+      }
+    }
+  }
+}

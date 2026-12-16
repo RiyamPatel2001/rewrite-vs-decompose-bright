@@ -1,0 +1,116 @@
+{
+  "patterns": [
+    "**/run.json"
+  ],
+  "num_files": 16,
+  "total_bytes": 13076954,
+  "metadata": {
+    "created_utc": "2026-12-12T19:04:43+00:00",
+    "git_commit": "ce16645c299db64e966f8f997f7c0d281a22491e",
+    "git_dirty": true,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  },
+  "files": [
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5/leetcode/run.json",
+      "bytes": 796162,
+      "sha256": "dd51835d41faae7aa858b1f762d1ead0042c7bedf344289308266cf3265b3371"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5/stackoverflow/run.json",
+      "bytes": 835173,
+      "sha256": "156b41ad661dc2f5935005b340a3060383c5a586e8624a2accbc39dcb868e64f"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5b/leetcode/run.json",
+      "bytes": 795134,
+      "sha256": "8e5118752d0ae063f157305e30aa705aaf84f2e2dc82d0f1c6ac77532b662da1"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r5b/stackoverflow/run.json",
+      "bytes": 836697,
+      "sha256": "9a6589d8159833e76421c7ea7f677ef6d00f11c1b280b89ddcb7d9fc786f202e"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r6/leetcode/run.json",
+      "bytes": 800464,
+      "sha256": "3162acfa08a92c8e1bb235ee96e129ac81e05409913c3184d8c05e62d7a84517"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r6/stackoverflow/run.json",
+      "bytes": 838416,
+      "sha256": "4f8657f22d5e07c091a8c3b1bc0c3d1324716c54501f9443d87339d653b1e34a"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r7/leetcode/run.json",
+      "bytes": 799997,
+      "sha256": "0328265dc77d44cc5a3526c613bb6cd0c11f06c996c7427ab724e6846eac8c92"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-4b/r7/stackoverflow/run.json",
+      "bytes": 835826,
+      "sha256": "ef20af85aa66d5c29675c6829073e931ac33f5ecffac7b75200b564ce5337a63"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5/leetcode/run.json",
+      "bytes": 794479,
+      "sha256": "4e7b4dafd1931c48712edcd08e0200aeb74b2febf6a2a1259684b0d6024225af"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5/stackoverflow/run.json",
+      "bytes": 837430,
+      "sha256": "e5e86462b930333dab36e4428a9aa42188fee3a71a64211f69b63a4a5e1e4af0"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5b/leetcode/run.json",
+      "bytes": 795114,
+      "sha256": "7e4b1b669f2a6fcbbaf018139cbb04dbe58602710dee6fe32603ee31bbbddb67"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r5b/stackoverflow/run.json",
+      "bytes": 836242,
+      "sha256": "7b0b9b21130e9ac562080eadefa543b179b98076a49f9e013c3d110857d493b2"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r6/leetcode/run.json",
+      "bytes": 800785,
+      "sha256": "1dcf583c8aad9ae1f68f804c0b33b934b60602c3e0b24c4156d6a7eb0099c95d"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r6/stackoverflow/run.json",
+      "bytes": 835778,
+      "sha256": "70451509e4d5d788f4769df15b232694cc53ba4dcec2a4798c7856b9d801abd5"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r7/leetcode/run.json",
+      "bytes": 800611,
+      "sha256": "f5f920d01972766667a87c8f94f3a413528990853bb83639b40640c787065500"
+    },
+    {
+      "path": "experiments/results/llm_r3_fusion/qwen3.5-9b/r7/stackoverflow/run.json",
+      "bytes": 838646,
+      "sha256": "139c16baaea2ae2dd4769c532fe30de7145caf866975b57b895b40f9b3e06e8d"
+    }
+  ]
+}

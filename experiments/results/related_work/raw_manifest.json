@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "experiments/results/related_work/raw/W4406058578/page_001.json",
+      "bytes": 936254,
+      "sha256": "97ab1df1d17da8bac7affd1596c2c79d15dce0b6d059030c19b2380000465d8b"
+    },
+    {
+      "path": "experiments/results/related_work/raw/W4406058578/page_002.json",
+      "bytes": 464235,
+      "sha256": "d1edb9fb840fbf6dc18ab72610ed15ea7bc1025886c100bd05bf36ee8dc23f68"
+    }
+  ]
+}

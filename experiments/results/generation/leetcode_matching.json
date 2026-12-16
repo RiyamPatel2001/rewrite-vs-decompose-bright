@@ -1,0 +1,1123 @@
+{
+  "config": "experiments/configs/generation.yaml",
+  "leetcodedataset": {
+    "repo": "newfacade/LeetCodeDataset",
+    "revision": "215604aeed660029df7de2fea5a4d7b6ed476a08",
+    "files": [
+      "LeetCodeDataset-train.jsonl",
+      "LeetCodeDataset-test.jsonl"
+    ]
+  },
+  "rule": "experiments/protocol.md, Generation study",
+  "counts": {
+    "queries": 142,
+    "exact": 125,
+    "fuzzy": 6,
+    "unmatched": 11,
+    "matched": 131,
+    "problems_matched_by_several_queries": 0
+  },
+  "fuzzy": {
+    "9": {
+      "status": "fuzzy",
+      "ratio": 0.9526315789473684,
+      "question_id": 274,
+      "task_id": "h-index",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "19": {
+      "status": "fuzzy",
+      "ratio": 0.9974937343358395,
+      "question_id": 401,
+      "task_id": "binary-watch",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "107": {
+      "status": "fuzzy",
+      "ratio": 0.9970501474926253,
+      "question_id": 2146,
+      "task_id": "k-highest-ranked-items-within-a-price-range",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "111": {
+      "status": "fuzzy",
+      "ratio": 0.9960753532182104,
+      "question_id": 2212,
+      "task_id": "maximum-points-in-an-archery-competition",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "118": {
+      "status": "fuzzy",
+      "ratio": 0.9952718676122931,
+      "question_id": 2251,
+      "task_id": "number-of-flowers-in-full-bloom",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "127": {
+      "status": "fuzzy",
+      "ratio": 0.9036144578313253,
+      "question_id": 2347,
+      "task_id": "best-poker-hand",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    }
+  },
+  "unmatched": {
+    "11": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "12": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "17": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "18": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "30": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "43": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "44": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "58": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "125": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "137": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "138": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    }
+  },
+  "problems_matched_by_several_queries": {},
+  "per_query": {
+    "0": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 42,
+      "task_id": "trapping-rain-water",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "1": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 51,
+      "task_id": "n-queens",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "2": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 52,
+      "task_id": "n-queens-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "3": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 84,
+      "task_id": "largest-rectangle-in-histogram",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "4": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 149,
+      "task_id": "max-points-on-a-line",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "5": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 207,
+      "task_id": "course-schedule",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "6": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 210,
+      "task_id": "course-schedule-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "7": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 218,
+      "task_id": "the-skyline-problem",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "8": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 273,
+      "task_id": "integer-to-english-words",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "9": {
+      "status": "fuzzy",
+      "ratio": 0.9526315789473684,
+      "question_id": 274,
+      "task_id": "h-index",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "10": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 278,
+      "task_id": "first-bad-version",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "11": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "12": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "13": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 310,
+      "task_id": "minimum-height-trees",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "14": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 319,
+      "task_id": "bulb-switcher",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "15": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 329,
+      "task_id": "longest-increasing-path-in-a-matrix",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "16": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 332,
+      "task_id": "reconstruct-itinerary",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "17": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "18": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "19": {
+      "status": "fuzzy",
+      "ratio": 0.9974937343358395,
+      "question_id": 401,
+      "task_id": "binary-watch",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "20": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 406,
+      "task_id": "queue-reconstruction-by-height",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "21": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 463,
+      "task_id": "island-perimeter",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "22": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 464,
+      "task_id": "can-i-win",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "23": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 473,
+      "task_id": "matchsticks-to-square",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "24": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 486,
+      "task_id": "predict-the-winner",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "25": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 502,
+      "task_id": "ipo",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "26": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 509,
+      "task_id": "fibonacci-number",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "27": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 646,
+      "task_id": "maximum-length-of-pair-chain",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "28": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 649,
+      "task_id": "dota2-senate",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "29": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 657,
+      "task_id": "robot-return-to-origin",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "30": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "31": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 672,
+      "task_id": "bulb-switcher-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "32": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 682,
+      "task_id": "baseball-game",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "33": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 684,
+      "task_id": "redundant-connection",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "34": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 695,
+      "task_id": "max-area-of-island",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "35": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 699,
+      "task_id": "falling-squares",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "36": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 739,
+      "task_id": "daily-temperatures",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "37": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 754,
+      "task_id": "reach-a-number",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "38": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 765,
+      "task_id": "couples-holding-hands",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "39": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 778,
+      "task_id": "swim-in-rising-water",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "40": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 812,
+      "task_id": "largest-triangle-area",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "41": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 834,
+      "task_id": "sum-of-distances-in-tree",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "42": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 845,
+      "task_id": "longest-mountain-in-array",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "43": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "44": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "45": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 882,
+      "task_id": "reachable-nodes-in-subdivided-graph",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "46": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 885,
+      "task_id": "spiral-matrix-iii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "47": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 904,
+      "task_id": "fruit-into-baskets",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "48": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 913,
+      "task_id": "cat-and-mouse",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "49": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 952,
+      "task_id": "largest-component-size-by-common-factor",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "50": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 973,
+      "task_id": "k-closest-points-to-origin",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "51": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 976,
+      "task_id": "largest-perimeter-triangle",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "52": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 979,
+      "task_id": "distribute-coins-in-binary-tree",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "53": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 980,
+      "task_id": "unique-paths-iii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "54": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 994,
+      "task_id": "rotting-oranges",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "55": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1000,
+      "task_id": "minimum-cost-to-merge-stones",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "56": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1040,
+      "task_id": "moving-stones-until-consecutive-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "57": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1104,
+      "task_id": "path-in-zigzag-labelled-binary-tree",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "58": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "59": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1275,
+      "task_id": "find-winner-on-a-tic-tac-toe-game",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "60": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1334,
+      "task_id": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "61": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1391,
+      "task_id": "check-if-there-is-a-valid-path-in-a-grid",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "62": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1406,
+      "task_id": "stone-game-iii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "63": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1419,
+      "task_id": "minimum-number-of-frogs-croaking",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "64": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1444,
+      "task_id": "number-of-ways-of-cutting-a-pizza",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "65": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1482,
+      "task_id": "minimum-number-of-days-to-make-m-bouquets",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "66": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1503,
+      "task_id": "last-moment-before-all-ants-fall-out-of-a-plank",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "67": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1510,
+      "task_id": "stone-game-iv",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "68": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1547,
+      "task_id": "minimum-cost-to-cut-a-stick",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "69": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1552,
+      "task_id": "magnetic-force-between-two-balls",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "70": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1568,
+      "task_id": "minimum-number-of-days-to-disconnect-island",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "71": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1591,
+      "task_id": "strange-printer-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "72": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1598,
+      "task_id": "crawler-log-folder",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "73": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1631,
+      "task_id": "path-with-minimum-effort",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "74": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1648,
+      "task_id": "sell-diminishing-valued-colored-balls",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "75": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1652,
+      "task_id": "defuse-the-bomb",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "76": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1654,
+      "task_id": "minimum-jumps-to-reach-home",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "77": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1710,
+      "task_id": "maximum-units-on-a-truck",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "78": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1723,
+      "task_id": "find-minimum-time-to-finish-all-jobs",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "79": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1728,
+      "task_id": "cat-and-mouse-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "80": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1751,
+      "task_id": "maximum-number-of-events-that-can-be-attended-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "81": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1776,
+      "task_id": "car-fleet-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "82": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1786,
+      "task_id": "number-of-restricted-paths-from-first-to-last-node",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "83": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1834,
+      "task_id": "single-threaded-cpu",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "84": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1854,
+      "task_id": "maximum-population-year",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "85": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1925,
+      "task_id": "count-square-sum-triples",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "86": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1943,
+      "task_id": "describe-the-painting",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "87": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1944,
+      "task_id": "number-of-visible-people-in-a-queue",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "88": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1952,
+      "task_id": "three-divisors",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "89": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1964,
+      "task_id": "find-the-longest-valid-obstacle-course-at-each-position",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "90": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1976,
+      "task_id": "number-of-ways-to-arrive-at-destination",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "91": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1984,
+      "task_id": "minimum-difference-between-highest-and-lowest-of-k-scores",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "92": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1986,
+      "task_id": "minimum-number-of-work-sessions-to-finish-the-tasks",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "93": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 1996,
+      "task_id": "the-number-of-weak-characters-in-the-game",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "94": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2008,
+      "task_id": "maximum-earnings-from-taxi",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "95": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2028,
+      "task_id": "find-missing-observations",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "96": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2045,
+      "task_id": "second-minimum-time-to-reach-destination",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "97": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2049,
+      "task_id": "count-nodes-with-the-highest-score",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "98": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2050,
+      "task_id": "parallel-courses-iii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "99": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2079,
+      "task_id": "watering-plants",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "100": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2100,
+      "task_id": "find-good-days-to-rob-the-bank",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "101": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2101,
+      "task_id": "detonate-the-maximum-bombs",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "102": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2103,
+      "task_id": "rings-and-rods",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "103": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2105,
+      "task_id": "watering-plants-ii",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "104": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2106,
+      "task_id": "maximum-fruits-harvested-after-at-most-k-steps",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "105": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2110,
+      "task_id": "number-of-smooth-descent-periods-of-a-stock",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "106": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2125,
+      "task_id": "number-of-laser-beams-in-a-bank",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "107": {
+      "status": "fuzzy",
+      "ratio": 0.9970501474926253,
+      "question_id": 2146,
+      "task_id": "k-highest-ranked-items-within-a-price-range",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "108": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2147,
+      "task_id": "number-of-ways-to-divide-a-long-corridor",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "109": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2162,
+      "task_id": "minimum-cost-to-set-cooking-time",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "110": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2171,
+      "task_id": "removing-minimum-number-of-magic-beans",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "111": {
+      "status": "fuzzy",
+      "ratio": 0.9960753532182104,
+      "question_id": 2212,
+      "task_id": "maximum-points-in-an-archery-competition",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "112": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2234,
+      "task_id": "maximum-total-beauty-of-the-gardens",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "113": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2240,
+      "task_id": "number-of-ways-to-buy-pens-and-pencils",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "114": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2245,
+      "task_id": "maximum-trailing-zeros-in-a-cornered-path",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "115": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2246,
+      "task_id": "longest-path-with-different-adjacent-characters",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "116": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2249,
+      "task_id": "count-lattice-points-inside-a-circle",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "117": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2250,
+      "task_id": "count-number-of-rectangles-containing-each-point",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "118": {
+      "status": "fuzzy",
+      "ratio": 0.9952718676122931,
+      "question_id": 2251,
+      "task_id": "number-of-flowers-in-full-bloom",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "119": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2257,
+      "task_id": "count-unguarded-cells-in-the-grid",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "120": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2271,
+      "task_id": "maximum-white-tiles-covered-by-a-carpet",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "121": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2274,
+      "task_id": "maximum-consecutive-floors-without-special-floors",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "122": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2280,
+      "task_id": "minimum-lines-to-represent-a-line-chart",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "123": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2290,
+      "task_id": "minimum-obstacle-removal-to-reach-corner",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "124": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2312,
+      "task_id": "selling-pieces-of-wood",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "125": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "126": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2328,
+      "task_id": "number-of-increasing-paths-in-a-grid",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "127": {
+      "status": "fuzzy",
+      "ratio": 0.9036144578313253,
+      "question_id": 2347,
+      "task_id": "best-poker-hand",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "128": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2406,
+      "task_id": "divide-intervals-into-minimum-number-of-groups",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "129": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2409,
+      "task_id": "count-days-spent-together",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "130": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2418,
+      "task_id": "sort-the-people",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "131": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2427,
+      "task_id": "number-of-common-factors",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "132": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2437,
+      "task_id": "number-of-valid-clock-times",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "133": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2467,
+      "task_id": "most-profitable-path-in-a-tree",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "134": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2481,
+      "task_id": "minimum-cuts-to-divide-a-circle",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "135": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2492,
+      "task_id": "minimum-score-of-a-path-between-two-cities",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "136": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2511,
+      "task_id": "maximum-enemy-forts-that-can-be-captured",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "137": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "138": {
+      "status": "unmatched",
+      "reason": "no candidate",
+      "candidates": []
+    },
+    "139": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2555,
+      "task_id": "maximize-win-from-two-segments",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "140": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2603,
+      "task_id": "collect-coins-in-a-tree",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    },
+    "141": {
+      "status": "exact",
+      "ratio": 1.0,
+      "question_id": 2611,
+      "task_id": "mice-and-cheese",
+      "source_file": "LeetCodeDataset-train.jsonl"
+    }
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T22:47:29+00:00",
+    "git_commit": "042e448dd3a2f3e8b48736819a82844eff4a4086",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

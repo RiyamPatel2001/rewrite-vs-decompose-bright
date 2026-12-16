@@ -1,0 +1,41 @@
+{
+  "patterns": [
+    "*.json"
+  ],
+  "num_files": 1,
+  "total_bytes": 111375,
+  "metadata": {
+    "created_utc": "2026-12-12T19:13:07+00:00",
+    "git_commit": "b3e1f9e0b2ce701a50cba9c95ac0ce6a826d0e31",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  },
+  "files": [
+    {
+      "path": "experiments/results/failure_labelling/key/method_hits.json",
+      "bytes": 111375,
+      "sha256": "8ae49149c9ac20136f056b73d358f6ff70cba7ff1d90c4d4e3bbd72a51956ba8"
+    }
+  ]
+}

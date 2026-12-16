@@ -1,0 +1,214 @@
+{
+  "config": {
+    "model": "qwen3.5-4b",
+    "model_repo": "mlx-community/Qwen3.5-4B-MLX-4bit",
+    "model_revision": "32f3e8ecf65426fc3306969496342d504bfa13f3",
+    "max_new_tokens": 200,
+    "message_template": "{prompt}\n\n{query}",
+    "enable_thinking": false,
+    "sampler": "greedy",
+    "short_output_words": 5
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T16:35:01+00:00",
+    "git_commit": "26be8c8c648cac166c4291dbe5a272577cc46721",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.27.1"
+    }
+  },
+  "results": [
+    {
+      "question": 0,
+      "method": "r5",
+      "input": "I have an array of meeting time intervals given as start and end pairs. How can I find the minimum number of conference rooms needed so that no two overlapping meetings share a room? My current approach compares every pair and is too slow for 100,000 meetings.",
+      "raw": "Search for optimal conference room allocation algorithm, sweep line algorithm, event-based sorting, interval scheduling, O(n log n) solution, and performance optimization for overlapping interval problems.",
+      "queries": [
+        "Search for optimal conference room allocation algorithm, sweep line algorithm, event-based sorting, interval scheduling, O(n log n) solution, and performance optimization for overlapping interval problems."
+      ],
+      "fallback": false,
+      "num_lines_raw": 1,
+      "finish_reason": "stop",
+      "generation_tokens": 35
+    },
+    {
+      "question": 0,
+      "method": "r5b",
+      "input": "I have an array of meeting time intervals given as start and end pairs. How can I find the minimum number of conference rooms needed so that no two overlapping meetings share a room? My current approach compares every pair and is too slow for 100,000 meetings.",
+      "raw": "Search query: \"minimum conference rooms needed overlapping intervals algorithm efficient solution\"\n\nFocus keywords: interval scheduling, greedy algorithm, sweep line algorithm, O(n log n), merge intervals, time complexity optimization, avoiding O(n^2) comparison, LeetCode 435 non-overlapping intervals, optimal room allocation strategy.",
+      "queries": [
+        "Search query: \"minimum conference rooms needed overlapping intervals algorithm efficient solution\" Focus keywords: interval scheduling, greedy algorithm, sweep line algorithm, O(n log n), merge intervals, time complexity optimization, avoiding O(n^2) comparison, LeetCode 435 non-overlapping intervals, optimal room allocation strategy."
+      ],
+      "fallback": false,
+      "num_lines_raw": 2,
+      "finish_reason": "stop",
+      "generation_tokens": 65
+    },
+    {
+      "question": 0,
+      "method": "r6",
+      "input": "I have an array of meeting time intervals given as start and end pairs. How can I find the minimum number of conference rooms needed so that no two overlapping meetings share a room? My current approach compares every pair and is too slow for 100,000 meetings.",
+      "raw": "Optimize meeting room allocation algorithm for large intervals\nGreedy strategy for minimum meeting rooms problem\nEfficient solution for overlapping interval scheduling",
+      "queries": [
+        "Optimize meeting room allocation algorithm for large intervals",
+        "Greedy strategy for minimum meeting rooms problem",
+        "Efficient solution for overlapping interval scheduling"
+      ],
+      "fallback": false,
+      "num_lines_raw": 3,
+      "finish_reason": "stop",
+      "generation_tokens": 27
+    },
+    {
+      "question": 0,
+      "method": "r7",
+      "input": "Search for optimal conference room allocation algorithm, sweep line algorithm, event-based sorting, interval scheduling, O(n log n) solution, and performance optimization for overlapping interval problems.",
+      "raw": "Search for optimal conference room allocation algorithm using sweep line approach\nFind event-based sorting techniques for interval scheduling problems\nDetermine O(n log n) solutions for overlapping interval performance optimization",
+      "queries": [
+        "Search for optimal conference room allocation algorithm using sweep line approach",
+        "Find event-based sorting techniques for interval scheduling problems",
+        "Determine O(n log n) solutions for overlapping interval performance optimization"
+      ],
+      "fallback": false,
+      "num_lines_raw": 3,
+      "finish_reason": "stop",
+      "generation_tokens": 36
+    },
+    {
+      "question": 1,
+      "method": "r5",
+      "input": "My Flask app works locally, but after deploying behind nginx every POST request returns 'CSRF token missing' even though the form includes the hidden token field. GET requests work fine. What could be stripping the token or the session cookie?",
+      "raw": "Flask CSRF token missing after nginx deployment POST requests session cookie stripping hidden field",
+      "queries": [
+        "Flask CSRF token missing after nginx deployment POST requests session cookie stripping hidden field"
+      ],
+      "fallback": false,
+      "num_lines_raw": 1,
+      "finish_reason": "stop",
+      "generation_tokens": 16
+    },
+    {
+      "question": 1,
+      "method": "r5b",
+      "input": "My Flask app works locally, but after deploying behind nginx every POST request returns 'CSRF token missing' even though the form includes the hidden token field. GET requests work fine. What could be stripping the token or the session cookie?",
+      "raw": "Flask CSRF token missing after nginx deployment POST requests session cookie stripping hidden field removed nginx reverse proxy headers security headers",
+      "queries": [
+        "Flask CSRF token missing after nginx deployment POST requests session cookie stripping hidden field removed nginx reverse proxy headers security headers"
+      ],
+      "fallback": false,
+      "num_lines_raw": 1,
+      "finish_reason": "stop",
+      "generation_tokens": 23
+    },
+    {
+      "question": 1,
+      "method": "r6",
+      "input": "My Flask app works locally, but after deploying behind nginx every POST request returns 'CSRF token missing' even though the form includes the hidden token field. GET requests work fine. What could be stripping the token or the session cookie?",
+      "raw": "Flask CSRF protection behavior with nginx reverse proxy\nNginx headers stripping Flask session cookies or CSRF tokens\nConfiguring Flask-WTF CSRF to work behind nginx",
+      "queries": [
+        "Flask CSRF protection behavior with nginx reverse proxy",
+        "Nginx headers stripping Flask session cookies or CSRF tokens",
+        "Configuring Flask-WTF CSRF to work behind nginx"
+      ],
+      "fallback": false,
+      "num_lines_raw": 3,
+      "finish_reason": "stop",
+      "generation_tokens": 33
+    },
+    {
+      "question": 1,
+      "method": "r7",
+      "input": "Flask CSRF token missing after nginx deployment POST requests session cookie stripping hidden field",
+      "raw": "Flask CSRF token generation and validation best practices\nNginx configuration to prevent session cookie stripping in production\nFlask-WTF CSRF protection integration with reverse proxies",
+      "queries": [
+        "Flask CSRF token generation and validation best practices",
+        "Nginx configuration to prevent session cookie stripping in production",
+        "Flask-WTF CSRF protection integration with reverse proxies"
+      ],
+      "fallback": false,
+      "num_lines_raw": 3,
+      "finish_reason": "stop",
+      "generation_tokens": 33
+    },
+    {
+      "question": 2,
+      "method": "r5",
+      "input": "In pandas, after a groupby on two columns followed by sum(), my result has a MultiIndex and I can no longer access the grouping columns by name. How do I get them back as regular columns, and why does this happen?",
+      "raw": "pandas groupby sum MultiIndex reset_index columns why lost grouping columns groupby aggregation MultiIndex reset_index columns",
+      "queries": [
+        "pandas groupby sum MultiIndex reset_index columns why lost grouping columns groupby aggregation MultiIndex reset_index columns"
+      ],
+      "fallback": false,
+      "num_lines_raw": 1,
+      "finish_reason": "stop",
+      "generation_tokens": 23
+    },
+    {
+      "question": 2,
+      "method": "r5b",
+      "input": "In pandas, after a groupby on two columns followed by sum(), my result has a MultiIndex and I can no longer access the grouping columns by name. How do I get them back as regular columns, and why does this happen?",
+      "raw": "pandas groupby sum MultiIndex reset_index columns lost grouping keys why happens. How to convert groupby result with MultiIndex back to DataFrame with original column names. Pandas groupby aggregation column access after sum. MultiIndex creation mechanism in pandas groupby.",
+      "queries": [
+        "pandas groupby sum MultiIndex reset_index columns lost grouping keys why happens. How to convert groupby result with MultiIndex back to DataFrame with original column names. Pandas groupby aggregation column access after sum. MultiIndex creation mechanism in pandas groupby."
+      ],
+      "fallback": false,
+      "num_lines_raw": 1,
+      "finish_reason": "stop",
+      "generation_tokens": 53
+    },
+    {
+      "question": 2,
+      "method": "r6",
+      "input": "In pandas, after a groupby on two columns followed by sum(), my result has a MultiIndex and I can no longer access the grouping columns by name. How do I get them back as regular columns, and why does this happen?",
+      "raw": "How to reset index after pandas groupby sum to get columns back\nWhy groupby sum creates a MultiIndex in pandas DataFrame\nPandas groupby sum MultiIndex reset_index method explanation",
+      "queries": [
+        "How to reset index after pandas groupby sum to get columns back",
+        "Why groupby sum creates a MultiIndex in pandas DataFrame",
+        "Pandas groupby sum MultiIndex reset_index method explanation"
+      ],
+      "fallback": false,
+      "num_lines_raw": 3,
+      "finish_reason": "stop",
+      "generation_tokens": 38
+    },
+    {
+      "question": 2,
+      "method": "r7",
+      "input": "pandas groupby sum MultiIndex reset_index columns why lost grouping columns groupby aggregation MultiIndex reset_index columns",
+      "raw": "pandas groupby sum MultiIndex reset_index columns why lost grouping columns\npandas groupby aggregation MultiIndex reset_index columns behavior\npandas MultiIndex reset_index columns drop level options",
+      "queries": [
+        "pandas groupby sum MultiIndex reset_index columns why lost grouping columns",
+        "pandas groupby aggregation MultiIndex reset_index columns behavior",
+        "pandas MultiIndex reset_index columns drop level options"
+      ],
+      "fallback": false,
+      "num_lines_raw": 3,
+      "finish_reason": "stop",
+      "generation_tokens": 38
+    }
+  ]
+}

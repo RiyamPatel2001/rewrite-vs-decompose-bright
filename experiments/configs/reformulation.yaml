@@ -1,0 +1,47 @@
+# Query generation for R4-R7, following experiments/protocol.md (incl. clarifications 1-7).
+# Prompts are copied verbatim from the protocol; a test checks this.
+protocol: experiments/protocol.md
+data_config: experiments/configs/bright_data.yaml
+llm_config: experiments/configs/llm.yaml
+output_dir: experiments/results/queries
+short_output_words: 5          # clarification 1: fewer than 5 words -> counted, not replaced
+qwen:
+  max_new_tokens: 200
+  message_template: "{prompt}\n\n{query}"   # single user turn, no system prompt, thinking off
+  methods:
+    r5:
+      prompt: "Rewrite the programming question below as a search query for finding documents that help solve it. Name the underlying problem and the concepts, algorithms, data structures, APIs or likely error causes involved. Do not solve it or write code. Reply with the query only, at most 80 words."
+      parse: single              # clarification 2: join all non-blank lines
+      input: original
+    r5b:
+      prompt: "Turn the programming question below into a query a search engine could use to find helpful reference material. Focus on the core problem and the techniques, concepts, APIs or probable error causes behind it. No solution and no code. Output only the query, 80 words maximum."
+      parse: single
+      input: original
+    r6:
+      prompt: "Break the programming question below into exactly 3 search queries, each targeting a different concept or piece of knowledge needed to answer it. Do not solve it or write code. Reply with 3 lines, one query per line, at most 30 words each."
+      parse: multi               # clarification 3: first 3 non-blank lines
+      input: original
+    r7:
+      prompt_from: r6            # R6 prompt applied to the R5 query
+      parse: multi
+      input: r5
+flan:                            # R4, clarification 5
+  model: google/flan-t5-base
+  revision: 7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+  source: app/featurization/feature_pipeline_bright.py (QueryReformulator.reformulate_query)
+  dtype: float32                 # the original used torch_dtype=float16
+  original_dtype: float16
+  device: mps
+  query_chars: 300
+  input_max_length: 512
+  output_max_length: 100
+  num_beams: 4
+  early_stopping: true
+  do_sample: false
+  fallback_chars: 200
+  identity_check_queries: 10     # first 10 LeetCode queries, generated twice
+# Made-up questions for the format check only (protocol: never BRIGHT queries).
+format_check_questions:
+  - "I have an array of meeting time intervals given as start and end pairs. How can I find the minimum number of conference rooms needed so that no two overlapping meetings share a room? My current approach compares every pair and is too slow for 100,000 meetings."
+  - "My Flask app works locally, but after deploying behind nginx every POST request returns 'CSRF token missing' even though the form includes the hidden token field. GET requests work fine. What could be stripping the token or the session cookie?"
+  - "In pandas, after a groupby on two columns followed by sum(), my result has a MultiIndex and I can no longer access the grouping columns by name. How do I get them back as regular columns, and why does this happen?"

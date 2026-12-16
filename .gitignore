@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Data
+data/raw/
+*.json
+*.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache
+.cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Keep experiment results (overrides the *.json / *.jsonl rules above)
+!experiments/results/**/*.json
+!experiments/results/**/*.jsonl
+
+# Large top-100 lists for LLM-query runs: kept on disk, listed with sha256 in
+# experiments/results/llm_retrieval/uncommitted_files_manifest.json
+experiments/results/llm_retrieval/**/run.json
+experiments/results/llm_retrieval/**/subqueries/*.json
+experiments/results/llm_r3_fusion/**/run.json

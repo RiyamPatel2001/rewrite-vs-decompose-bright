@@ -1,0 +1,59 @@
+{
+  "config_hash": "00141694a1dd9f2a00a6429c9dd646091f4fe0e50fadff4147ab90403edf0218",
+  "settings": {
+    "model": "qwen3.5-4b",
+    "model_repo": "mlx-community/Qwen3.5-4B-MLX-4bit",
+    "model_revision": "32f3e8ecf65426fc3306969496342d504bfa13f3",
+    "max_new_tokens": 200,
+    "message_template": "{prompt}\n\n{query}",
+    "enable_thinking": false,
+    "sampler": "greedy",
+    "short_output_words": 5,
+    "method": "r5b",
+    "prompt": "Turn the programming question below into a query a search engine could use to find helpful reference material. Focus on the core problem and the techniques, concepts, APIs or probable error causes behind it. No solution and no code. Output only the query, 80 words maximum.",
+    "parse": "single",
+    "input": "original",
+    "domain": "stackoverflow",
+    "data_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7"
+  },
+  "inputs": {},
+  "queries_source": {
+    "dataset": "xlangai/BRIGHT",
+    "file": "examples/stackoverflow-00000-of-00001.parquet",
+    "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+    "file_sha256": "620ce4a28ed2e53376d01518ebc9d58b064322023e0583fbf8e4252c37533869"
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T17:00:16+00:00",
+    "git_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "mlx": "0.32.5",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.27.1"
+    }
+  }
+}

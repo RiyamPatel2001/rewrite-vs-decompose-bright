@@ -1,0 +1,36 @@
+# Retrieval, scoring, bootstrap and router for R4-R7 (experiments/protocol.md, clarifications 1-12).
+name: llm_retrieval
+data_config: experiments/configs/bright_data.yaml
+bm25_config: experiments/configs/bm25.yaml
+sbert_config: experiments/configs/sbert.yaml
+queries_dir: experiments/results/queries
+query_runs:                      # <model>: methods, read from <queries_dir>/<model>/<method>/<domain>.jsonl
+  flan-t5-base: [r4]
+  qwen3.5-4b: [r5, r5b, r6, r7]
+  qwen3.5-9b: [r5, r5b, r6, r7]
+multi_methods: [r6, r7]          # clarification 8: two-level fusion across sub-queries
+rrf_k: 60
+top_k: 100
+retrievers: [bm25, sbert, fused] # primary = fused
+exploratory_nonum:               # declared before scoring; clarification 9
+  domains: [leetcode]
+  methods: [r5, r5b, r7]
+  pattern: '(?i)leetcode\s*(problem\s*)?#?\s*\d+'
+r3_check:                        # the original query must reproduce the committed R1/R2/R3 runs exactly
+  bm25: experiments/results/bm25
+  sbert: experiments/results/sbert
+  fused: experiments/results/rrf_bm25_sbert
+output_dir: experiments/results/llm_retrieval
+analysis:
+  output_dir: experiments/results/llm_analysis
+  primary_model: qwen3.5-4b
+  sensitivity_models: [qwen3.5-9b]
+  metric: nDCG@10
+  bootstrap: {resamples: 10000, seed: 0, ci: 95}
+  router:
+    folds: 5
+    seed: 0
+    feature_sets:
+      S: [query_words, bm25_score_gap, sbert_score_gap]
+      S+A: [query_words, bm25_score_gap, sbert_score_gap, bm25_sbert_top10_overlap]
+      S+A+B: [query_words, bm25_score_gap, sbert_score_gap, bm25_sbert_top10_overlap, r5_r5b_fused_top10_overlap]

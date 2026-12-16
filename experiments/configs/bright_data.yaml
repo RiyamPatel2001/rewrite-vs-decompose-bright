@@ -1,0 +1,20 @@
+# BRIGHT data used by all experiments. Each domain is evaluated against its own corpus.
+dataset: xlangai/BRIGHT
+# Pinned HF commit (2026-11-18). Includes the 2026-11-07 label corrections, which
+# changed 16 StackOverflow queries' gold_ids / gold_ids_long (corpora unchanged).
+revision: 8c3fa985016abc6b0e914d82dd01950e0669c0b7
+domains:
+  leetcode:
+    expected_queries: 142
+    expected_documents: 413932
+    expected_gold_ids: {main: 262}
+  stackoverflow:
+    expected_queries: 117
+    expected_documents: 107081
+    expected_gold_ids: {main: 569, pre_2026_11_07: 478}
+# Extra label sets scored alongside the main labels (from `revision`). Only gold_ids
+# differ; corpus, query text and excluded_ids must be identical (checked on load).
+extra_label_revisions:
+  stackoverflow:
+    pre_2026_11_07: 3066d29c9651a576c8aba4832d249807b181ecae
+report_path: experiments/results/data_check/bright_counts.json

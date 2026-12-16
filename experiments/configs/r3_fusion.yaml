@@ -1,0 +1,13 @@
+# Exploratory, added after seeing the primary results (experiments/protocol.md):
+# RRF of the saved fused R3 top-100 and the saved fused method top-100, equal weight.
+name: r3_method_fusion
+data_config: experiments/configs/bright_data.yaml
+r3_run: experiments/results/rrf_bm25_sbert        # <domain>/run.json, committed
+method_runs: experiments/results/llm_retrieval    # <model>/<method>/fused/<domain>/run.json, not committed
+method_runs_manifest: experiments/results/llm_retrieval/uncommitted_files_manifest.json
+models: [qwen3.5-4b, qwen3.5-9b]
+methods: [r5, r5b, r6, r7]
+rrf_k: 60
+top_k: 100
+bootstrap: {resamples: 10000, seed: 0, ci: 95}   # same as the primary analysis
+output_dir: experiments/results/llm_r3_fusion

@@ -1,0 +1,45 @@
+{
+  "model": "qwen3.5-4b",
+  "repo": "mlx-community/Qwen3.5-4B-MLX-4bit",
+  "revision": "32f3e8ecf65426fc3306969496342d504bfa13f3",
+  "sampler": "greedy",
+  "enable_thinking": false,
+  "seed": 0,
+  "max_new_tokens": 2048,
+  "doc_max_tokens": 1200,
+  "docs_per_condition": 5,
+  "system": "You are a helpful programming assistant. Answer the user's question. Any documents provided may or may not be relevant to the question.",
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.1"
+  },
+  "settings_sha256": "0b2ad2886cce7e2e9d714f592ac23fcbd05387adc4453c8e597f5ca2edc68cf2",
+  "metadata": {
+    "created_utc": "2026-12-13T22:03:06+00:00",
+    "git_commit": "04d3c340ee4de98dd4f7e375efd8378c09820326",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

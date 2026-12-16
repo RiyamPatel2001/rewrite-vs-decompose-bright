@@ -1,0 +1,308 @@
+id,year,title,missing_abstract,missing_arxiv_id
+W7161092691,,Clinical process-aware medical dialogue systems,0,1
+W4403383164,2024,BMX: Entropy-weighted Similarity and Semantic-enhanced Lexical Search,0,0
+W4404571240,2024,Drowning in Documents: Consequences of Scaling Reranker Inference,0,0
+W4404344675,2024,JudgeRank: Leveraging Large Language Models for Reasoning-Intensive Reranking,0,0
+W4403324109,2024,ReasoningRank: Teaching Student Models to Rank through Reasoning-Based Knowledge Distillation,0,0
+W4405354964,2024,When Text Embedding Meets Large Language Model: A Comprehensive Survey,0,0
+W4408395322,2025,A Reasoning-Focused Legal Retrieval Benchmark,0,0
+W4414990920,2025,"A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges",0,0
+W4404534210,2025,"A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",0,0
+W7110514067,2025,Advancing knowledge-augmented reasoning and safety towards reliable large language models,0,1
+W4412889733,2025,Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models,0,0
+W4415338992,2025,ATEB: Evaluating and Improving Advanced NLP Tasks for Text Embedding Models,0,0
+W4410027464,2025,Automated Insights Into GitHub Collaboration Dynamics,0,1
+W4417439098,2025,"Benchmarking AI Models in Software Engineering: A Review, Search Tool, and Unified Approach for Elevating Benchmark Quality",0,0
+W4416034484,2025,Beyond Contrastive Learning: Synthetic Data Enables List-wise Training with Multiple Levels of Relevance,0,0
+W4417127395,2025,"BRIGHT+: Upgrading the BRIGHT Benchmark with MARCUS, a Multi-Agent RAG Clean-Up Suite",0,0
+W4412889385,2025,Can Multi-turn Self-refined Single Agent LMs with Retrieval Solve Hard Coding Problems?,0,0
+W4412889921,2025,Can We Further Elicit Reasoning in LLMs? Critic-Guided Planning with Retrieval-Augmentation for Solving Challenging Tasks,0,0
+W4409155935,2025,Challenges and Paths Towards AI for Software Engineering,0,0
+W4416034209,2025,Controlled Retrieval-augmented Context Evaluation for Long-form RAG,0,0
+W4416035161,2025,CoRanking: Collaborative Ranking with Small and Large Ranking Agents,0,0
+W4412888252,2025,CtrlA: Adaptive Retrieval-Augmented Generation via Inherent Control,0,0
+W4412673508,2025,Distillation and Refinement of Reasoning in Small Language Models for Document Re-ranking,0,0
+W4416037157,2025,Efficiency-Effectiveness Reranking FLOPs for LLM-based Rerankers,0,0
+W4415785171,2025,Embedding Models: A Comprehensive Review with Task-Oriented Assessment,0,1
+W4412889525,2025,Enhancing Retrieval Systems with Inference-Time Logical Reasoning,0,1
+W4415196400,2025,EnrichIndex: Using LLMs to Enrich Retrieval Indices Offline,0,0
+W4416078617,2025,Exploring Reasoning-Infused Text Embedding with Large Language Models for Zero-Shot Dense Retrieval,0,0
+W4417091715,2025,FreshStack: Building Realistic Benchmarks for Evaluating Retrieval on Technical Documents,0,0
+W4416035022,2025,From Token to Action: State Machine Reasoning to Mitigate Overthinking in Information Retrieval,0,0
+W4416034664,2025,"Hard Negatives, Hard Lessons: Revisiting Training Data Quality for Robust Information Retrieval with LLMs",0,0
+W7137820405,2025,Hint-Augmented Re-ranking: Efficient Product Search using LLM-Based Query Decomposition,0,0
+W4412888702,2025,HopRAG: Multi-Hop Reasoning for Logic-Aware Retrieval-Augmented Generation,0,0
+W4411120056,2025,IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval,0,1
+W4416113767,2025,IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval,0,0
+W4417068638,2025,Imagine All The Relevance: Scenario-Profiled Indexing with Knowledge Expansion for Dense Retrieval,0,0
+W4416526760,2025,IMPersona: Evaluating Individual Level LM Impersonation,0,0
+W4416035303,2025,ImpliRet: Benchmarking the Implicit Fact Retrieval Challenge,0,0
+W4411811400,2025,Instruction Tuning TextFlow Semi-automatic RFCs Generation,1,1
+W4399913017,2025,InstructRAG: Instructing Retrieval-Augmented Generation via Self-Synthesized Rationales,0,0
+W7131644485,2025,KGEIR: Knowledge Graph-Enhanced Iterative Reasoning for Multi-Hop Question Answering,0,1
+W4414014501,2025,Large Language Models for Information Retrieval: A Survey,0,0
+W7104006440,2025,Let Multimodal Embedders Learn When to Augment Query via Adaptive Query Augmentation,0,0
+W4416036479,2025,LimRank: Less is More for Reasoning-Intensive Information Reranking,0,1
+W4416138634,2025,Locality Preserving Markovian Transition for Instance Retrieval,0,0
+W4403786582,2025,Making Text Embedders Few-Shot Learners,0,0
+W4415161188,2025,Mieb: Massive Image Embedding Benchmark,0,0
+W4412889846,2025,MIR: Methodology Inspiration Retrieval for Scientific Research Problems,0,1
+W4414888812,2025,MIR: Methodology Inspiration Retrieval for Scientific Research Problems,0,0
+W4415329063,2025,MIRB: Mathematical Information Retrieval Benchmark,0,0
+W4416034929,2025,MOLE: Metadata Extraction and Validation in Scientific Papers Using LLMs,0,0
+W4416035935,2025,MRAG: A Modular Retrieval Framework for Time-Sensitive Question Answering,0,0
+W4416034679,2025,MultiConIR: Towards Multi-Condition Information Retrieval,0,0
+W4407425059,2025,O1 Embedder: Let Retrievers Think Before Action,0,0
+W4416682751,2025,OpinioRAG: Towards Generating User-Centric Opinion Highlights from Large-scale Online Reviews,0,0
+W4416155353,2025,PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation,0,0
+W7238568856,2025,Position: Future Research and Challenges Remain Towards AI for Software Engineering,0,1
+W4416018085,2025,PyLate: Flexible Training and Retrieval for Late Interaction Models,0,0
+W7108362331,2025,RaCT: Ranking-aware Chain-of-Thought Optimization for LLMs,0,0
+W4416036480,2025,RaDeR: Reasoning-aware Dense Retrieval Models,0,0
+W4415023959,2025,Rank-K: Test-Time Reasoning for Listwise Reranking,0,0
+W4415190470,2025,Rank1: Test-Time Compute for Reranking in Information Retrieval,0,0
+W4416034543,2025,RAR2: Retrieval-Augmented Medical Reasoning via Thought-Driven Retrieval,0,0
+W4416036933,2025,REARANK: Reasoning Re-ranking Agent via Reinforcement Learning,0,0
+W4412377049,2025,Reason-to-Rank: Distilling Direct and Comparative Reasoning from Large Language Models for Document Reranking,0,1
+W4415056030,2025,Reason to Retrieve: Enhancing Query Understanding through Decomposition and Interpretation,0,0
+W4415234096,2025,Reasoning Beyond the Obvious: Evaluating Divergent and Convergent Thinking in LLMs for Financial Scenarios,0,0
+W4417170712,2025,ReasonIR: Training Retrievers for Reasoning Tasks,0,0
+W7106176688,2025,Refine Thought: A Test-Time Inference Method for Embedding Model Reasoning,0,0
+W4416036052,2025,Reinforced Query Reasoners for Reasoning-intensive Retrieval Tasks,0,0
+W4415328936,2025,Reranking with Compressed Document Representation,0,0
+W4410730188,2025,Rethinking Sparse Lexical Representations for Image Retrieval in the Age of Rising Multi-modal Large Language Models,1,0
+W7196937054,2025,Retrieval is Not Enough: Enhancing RAG through Test-Time Critique and Optimization,0,0
+W4416036482,2025,s1: Simple test-time scaling,0,0
+W4412877044,2025,ScIRGen: Synthesize Realistic and Large-Scale RAG Dataset for Scientific Research,0,0
+W4416037227,2025,SportReason: Evaluating Retrieval-Augmented Reasoning across Tables and Text for Sports Question Answering,0,1
+W4416034633,2025,SQUARE: Unsupervised Retrieval Adaptation via Synthetic Data,0,1
+W7196994746,2025,SSRB: Direct Natural Language Querying to Massive Heterogeneous Semi-Structured Data,0,1
+W4416076398,2025,SUCEA: Reasoning-Intensive Retrieval for Adversarial Fact-checking through Claim Decomposition and Editing,0,0
+W4416188982,2025,Think Before You Retrieve: Learning Test-Time Adaptive Search with Small Language Models,0,0
+W4416033948,2025,ThinkQE: Query Expansion via an Evolving Thinking Process,0,0
+W4416888703,2025,Toward Generalizable Evaluation in the LLM Era: A Survey Beyond Benchmarks,0,0
+W4415037571,2025,Towards Better Instruction Following Retrieval Models,0,0
+W4416037243,2025,Training a Utility-based Retriever Through Shared Context Attribution for Retrieval-Augmented Language Models,0,0
+W4417114652,2025,When Models Know More Than They Can Explain: Quantifying Knowledge Transfer in Human-AI Collaboration,0,0
+W4399447563,2026,A Bi-metric Framework for Fast Similarity Search,0,0
+W7241609538,2026,A Comparative Reproducibility Study of Jev and Leading Reranking Models,0,0
+W7171505919,2026,A New Role for Relevance: Guiding Corpus Interaction in Agentic Search,0,0
+W7140112768,2026,A Representation Sharpening Framework for Zero Shot Dense Retrieval,0,0
+W7166860182,2026,A Survey of Large Language Model-Based Search Agents,0,1
+W4407820180,2026,A Survey of Model Architectures in Information Retrieval,0,0
+W7166852561,2026,A Survey of Reasoning-Intensive Retrieval: Progress and Challenges,0,0
+W7223784202,2026,ACARE: Agent-Context-Aware Reranker for Iterative Search,0,0
+W7166878173,2026,Adaptive Retrieval for Reasoning,0,0
+W7164828678,2026,ADORE: Iterative Query Expansion with Retrieval-Grounded Relevance Feedback,0,0
+W7160601368,2026,AgenticRAG: Agentic Retrieval for Enterprise Knowledge Bases,0,0
+W4415318059,2026,"All Claims Are Equal, but Some Claims Are More Equal Than Others: Importance-Sensitive Factuality Evaluation of LLM Generations",0,0
+W7155403972,2026,An Agentic Approach to Metadata Reasoning,0,0
+W7238716154,2026,AOEB: Benchmarking Agent-Oriented Multimodal Embeddings,0,1
+W7168404336,2026,APR: Adaptive Personalised Reranking For Conversational Search,0,1
+W7168369358,2026,"Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead",0,0
+W7128606007,2026,ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge,0,0
+W7224911801,2026,ATLAS-Bench: An Agentic Tool-Use Benchmark for Local Area Search,0,0
+W7154572266,2026,AtomRAG: atomic query decomposition for multi-hop retrieval-augmented generation,0,1
+W7236878219,2026,Automated Extraction of Design-Decision Rationales in Internet Protocols,0,1
+W7168394732,2026,Automating Generation of Long-Form Queries,0,1
+W4416065682,2026,Benchmarking Information Retrieval Models on Complex Retrieval Tasks,0,0
+W7235826859,2026,"Benchmarks, Data, and Evaluation for Robust Retrieval and Retrieval-Augmented Generation on Heterogeneous Domains and Languages",0,1
+W4414790542,2026,BESPOKE: Benchmark for Search-Augmented Large Language Model Personalization via Diagnostic Feedback,0,0
+W7214961885,2026,Better Nearest Neighbor Graph Indices via (Efficient) LLM-Guided Pruning,0,0
+W7225120617,2026,"Better Retrievers, Worse Labels: How Incomplete Relevance Judgments Distort Abstention Evaluation in Conversational RAG",0,0
+W7166849149,2026,Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval,0,1
+W7242333311,2026,Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking,0,0
+W7204907943,2026,Beyond Polarization: The Generative Constraint of Chain-of-Thought in Pointwise Reranking,0,0
+W7170131896,2026,Beyond Relevance-Centric Retrieval: Rubric-Oriented Document Set Selection and Ranking,0,0
+W7220726675,2026,Beyond Semantic Similarity: Performance and Costs of Agentic Retrieval for Complex Tasks,0,0
+W7160633197,2026,Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction,0,0
+W4416065119,2026,Beyond Sequential Reranking: Reranker-Guided Search Improves Reasoning Intensive Retrieval,0,0
+W7166826951,2026,BracketRank: Large Language Model Document Ranking via Reasoning-based Competitive Elimination,0,0
+W7152728464,2026,BRIDGE: Multimodal-to-Text Retrieval via Reinforcement-Learned Query Alignment,0,0
+W4392576636,2026,Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders,0,0
+W7166830541,2026,BrowseComp-Plus: A Fair and Disentangled Evaluation Benchmark for Deep Search Agents,0,0
+W7140097494,2026,CacheNotes: Task-Aware Key-Value Cache Compression for Reasoning-Intensive Knowledge Tasks,0,1
+W7162108716,2026,CAMI: Cost-Aware Agent-Guided Multi-Indexing for Semantic Retrieval,0,1
+W7166653553,2026,CAMI: Cost-Aware Agent-Guided Multi-Indexing for Semantic Retrieval,0,0
+W7250337900,2026,Can Coding Agents Build Search Engines?,0,0
+W7124700920,2026,Can Instructed Retrieval Models Really Support Exploration?,0,0
+W7236648256,2026,Can Large Language Models Truly Reason? From Stochastic Parrots to In-Context Learners,0,1
+W7203710409,2026,Can Retrievers Find the Same Paper from Different Aspects? A Multi-Aspect Full-Paper Scientific Retrieval Benchmark,0,0
+W7223835036,2026,Can System-1-Style Decision Models Replace Dedicated Rerankers in RAG? A Systems Evaluation,0,0
+W7166864223,2026,"Code-Switching Information Retrieval: Benchmarks, Analysis, and the Limits of Current Retrievers",0,0
+W7165169515,2026,Compact Geometric Representations of Hierarchies,0,0
+W7216595941,2026,Component-Aware Feedback for Self-Evolving Programs,0,0
+W7138347032,2026,Compute Allocation for Reasoning-Intensive Retrieval Agents,0,0
+W7224926999,2026,Contextual Embeddings Beyond the Gold Chunk,0,0
+W4416435425,2026,Contextual Relevance and Adaptive Sampling for LLM-Based Document Reranking,0,0
+W7171557263,2026,Contrastive Parameter Disentanglement for Multi-modal Remote Sensing Image Generation,0,0
+W4415067971,2026,CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval,0,0
+W7139084441,2026,CRE-T1 Preview Technical Report: Beyond Contrastive Learning for Reasoning-Intensive Retrieval,0,0
+W7223050741,2026,Cross-Pollination Retrieval: Finding Transferable Ideas Across Fields in Scientific Literature,0,0
+W7241586336,2026,Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost,0,0
+W7225094382,2026,DecisionRank: On-Policy Distillation for Decision-Model Rerankers,0,0
+W7240039327,2026,DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models,0,0
+W7202193110,2026,Difficulty-Gated Fusion of Reasoning Views for Temporal Retrieval,0,0
+W7171528359,2026,Do Current Retrievers Cover All the Evidence? A Controlled Study of Conjunctive Cross-Page Retrieval,0,0
+W7126233576,2026,Do Reasoning Models Enhance Embedding Models?,0,0
+W4416331536,2026,DocLens: A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding,0,0
+W7140116796,2026,Does Reasoning Make Search More Fair? Comparing Fairness in Reasoning and Non-reasoning Rerankers,1,0
+W4416453570,2026,Don’t “Overthink” Pointwise Reranking: Is Reasoning Truly Necessary?,0,0
+W7208729783,2026,DoPR: Reusable Compressed Document Prefixes for Efficient LLM Reranking,0,0
+W7164880517,2026,Dr-DCI: Scaling Direct Corpus Interaction via Dynamic Workspace Expansion,0,0
+W4415909451,2026,E2Rank: Unifying Text Embedding and Listwise Reranking for Effective and Efficient Search,0,0
+W7159039482,2026,Efficient Listwise Reranking with Compressed Document Representations,0,0
+W7170232474,2026,ElicitR: Unlocking Latent Reasoning in Dense Retrievers via Generative Regularization,0,1
+W7207628032,2026,Encodage hiérarchique pour surmonter les raccourcis en recherche d’information à long contexte,0,1
+W7204517694,2026,"Equal Ranking Quality, Different Decisions: Measuring and Reducing Order Dependence in LLM Scorers",0,0
+W7138376532,2026,ERank: Fusing Supervised Fine-Tuning and Reinforcement Learning for Effective and Efficient Text Reranking,0,0
+W4416978181,2026,Evaluating Legal Reasoning Traces with Legal Issue Tree Rubrics,0,0
+W7213402202,2026,EviScope: Paired Counterfactual Evidence Diagnostics for Faithful and Efficient Grounded Language Models,0,0
+W7250141949,2026,FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval,0,0
+W7238710352,2026,From Extraction to Deduction: Resolving Functional Misalignment in RAG via a Collaborative Critic-Reasoner Framework,0,1
+W7225176631,2026,From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings,0,0
+W7225114019,2026,Geese Belong in (Data) Lakes: An Index Lake for Anserini,0,1
+W7203461227,2026,GEM: A Generative Embedding Model Bridging Reasoning and Retrieval,0,0
+W7204868179,2026,Generative Retrieval for E-commerce: Jointly Learning Embedding and Codebook with Same Product Cluster,0,0
+W7242382383,2026,GeoSeek: Are We Ready for Planetary-Scale Earth Observation?,0,0
+W7239373806,2026,GraphSeer: Multimodal Knowledge Graph Relational Image Retrieval with MLLMs,0,0
+W7160941411,2026,"GRC: Unifying Reasoning-Driven Generation, Retrieval and Compression",0,0
+W7207683437,2026,Group-Aware Adaptive Retrieval for Evidence Navigation,0,0
+W4416349185,2026,GroupRank: A Groupwise Paradigm for Effective and Efficient Passage Reranking with LLMs,0,0
+W7165648218,2026,HAKARI-Bench: A Lightweight Benchmark for Comparing Retrieval Architectures and Efficiency Settings under Unified Conditions,0,0
+W7152410098,2026,"HIVE: Query, Hypothesize, Verify An LLM Framework for Multimodal Reasoning-Intensive Retrieval",0,0
+W7127309879,2026,Inferential Question Answering,0,0
+W4415311480,2026,InsertRank: LLMs can reason over BM25 scores to Improve Listwise Reranking,0,0
+W7196941425,2026,InsightEmb: Learning Action-Intent Embeddings for Agentic Insight Retrieval,0,0
+W7242327673,2026,Instinct-Reranker: From Ranking to Decisions in Retrieval,0,0
+W7167899984,2026,Internalizing Explicit Reasoning into Latent Space for Dense Retrieval,0,0
+W4415967427,2026,Investigating LLM Capabilities on Long Context Comprehension for Clinical Question Answering,0,0
+W7223285114,2026,Joint or Per-Option? Compact Encoders for Closed-Set Decisions from 17 Million to 1 Billion Parameters,0,0
+W7133596291,2026,$τ$-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge,0,0
+W7117971379,2026,"Knowledge Graphs as Unified Agentic Memory for Improved Retrieval, Reasoning and Causal Analysis in Cloud Database Operations",1,1
+W7128061190,2026,Knowledge intensive agents,0,1
+W7222406367,2026,Lean Graph Search for Formal Theorem Proving,0,0
+W7161168200,2026,LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving,0,0
+W7220748527,2026,Learning Query Encoders Can Be Hard Even When Vector Retrieval Is Geometrically Easy,0,0
+W7164513051,2026,Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning,0,0
+W7220922298,2026,Learning to Retrieve via Reinforcement Learning in Embedding Space,0,0
+W7168410131,2026,Learning to Route Queries to Heads for Attention-based Re-ranking with Large Language Models,0,0
+W7222412115,2026,Learning When to Think: Utility-Guided Adaptive Reasoning for Efficient Text Retrieval,0,0
+W7223213975,2026,Let Agents Design How They Search: Automatic Interface Optimization for Agentic Search,0,0
+W7166810378,2026,Let Retrievers Think Before Action: Thought-Augmented Embedding for Dense Retrieval,0,1
+W7252306718,2026,Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval,0,0
+W7222663583,2026,Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries,0,0
+W4416712105,2026,"Lighting the Way for BRIGHT: Reproducible Baselines with Anserini, Pyserini, and RankLLM",0,0
+W4415249795,2026,LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster Query Inference,0,0
+W4415275277,2026,LLM-guided Hierarchical Search for End-to-end Reasoning Intensive Retrieval,0,0
+W7135027088,2026,LLM2Vec-Gen: Generative Embeddings from Large Language Models,0,0
+W4405562150,2026,LLMs Are Also Effective Embedding Models: An In-depth Overview,0,0
+W7128494421,2026,LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth,0,0
+W7214918558,2026,LongHarness Bench: Stress-Testing Language Model Harnesses for Long-Context Reasoning,0,0
+W7247728395,2026,Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers,0,0
+W7118653820,2026,M o N a C o: More Natural and Complex Questions for Reasoning Across Dozens of Documents,0,0
+W7152430146,2026,MARVEL: Multimodal Adaptive Reasoning-intensiVe Expand-rerank and retrievaL,0,0
+W7147341943,2026,MemRerank: Preference Memory for Personalized Product Reranking,0,0
+W7223043023,2026,MemRevise: A Self-Revising Memory for Conversational Search,0,0
+W7140094796,2026,Metacognitive Multi-agent Retrieval-Augmented Generation for Multi-hop Reasoning,1,1
+W7236012171,2026,MIPR: A Benchmark for Reasoning-Intensive Multimodal Intent-to-Product Retrieval with Multi-Category Solutions,0,0
+W7242096611,2026,Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing,0,0
+W7196995586,2026,MM-BRIGHT: A Multi-Task Multimodal Benchmark for Reasoning-Intensive Retrieval,0,0
+W7157275699,2026,MMEB-V3: Measuring the Performance Gaps of Omni-Modality Embedding Models,0,0
+W7234873001,2026,MMIntentFlow: An Intent-Driven Real-Time Multimodal Search System with Image-Text Queries at Xiaohongshu,0,0
+W7138123786,2026,Modeling Uncertainty Trends for Timely Retrieval in Dynamic RAG,0,0
+W7224491423,2026,MoraLink: Bridging Morals and Narrative Fables for Retrieval,0,1
+W4417135151,2026,MRMR: A Realistic and Expert-Level Multidisciplinary Benchmark for Reasoning-Intensive Multimodal Retrieval,0,0
+W7224577411,2026,NaturalPRISM: A Natural Language Premise Retrieval Task for Research-level Intermediate Proof States,0,1
+W7242346029,2026,Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval,0,0
+W7214352733,2026,No More Free Lunch: Corpus Task Complexity Matters as Corpora Grow,0,0
+W7160650496,2026,OBLIQ-Bench: Exposing Overlooked Bottlenecks in Modern Retrievers with Latent and Implicit Queries,0,0
+W7214301822,2026,OBLIQ-IR: Training a Dense Retriever for Oblique Queries,0,0
+W7134847331,2026,OfficeQA Pro: An Enterprise Benchmark for End-to-End Grounded Reasoning,0,0
+W7155031503,2026,On the Robustness of LLM-Based Dense Retrievers: A Systematic Analysis of Generalizability and Stability,0,0
+W4414451943,2026,On the Theoretical Limitations of Embedding-Based Retrieval,0,0
+W7241968365,2026,"One Offset, Many Models: A Weight-Space Audit of Decision Models",0,0
+W7212080260,2026,OntologyBench: Can Dense Retrieval Satisfy Structured Biomedical Constraints?,0,0
+W7213315593,2026,PACE: Progressive Angular-to-Norm Contrastive Embedding,0,0
+W7215102960,2026,PatchHolmes: Agentic Patch Retrieval via Listwise Selection,0,0
+W7220717124,2026,Periscope: Extending Frozen Language Models Beyond Their Context Window,0,0
+W7165782065,2026,PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation,0,0
+W7138870748,2026,PJB: A Reasoning-Aware Benchmark for Person-Job Retrieval,0,0
+W4417256363,2026,"Position: Text Embeddings Should Capture Implicit Semantics, Not Just Surface Meaning",0,0
+W7221514283,2026,PRIME: Pre-Retrieval Index Modeling Enhancement for Structured Document Retrieval-Real,0,0
+W7166862859,2026,PRInTS: Reward Modeling for Long-Horizon Information Seeking,0,0
+W4415955445,2026,Prior Knowledge Makes It Possible: From Sublinear Graph Algorithms to LLM Test-Time Methods,0,0
+W7225129434,2026,ProSearch: Benchmarking Multi-Constraint Protocol Retrieval in Experimental Science,0,0
+W7214649287,2026,QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking,0,0
+W7128786747,2026,Query-focused and Memory-aware Reranker for Long Context Processing,0,0
+W4415024459,2026,R2MED: A Benchmark for Reasoning-Driven Medical Retrieval,0,0
+W7165078616,2026,Розробка інтелектуальної системи аналізу європейської корпоративної фінансової звітності на основі технології RAG,0,1
+W7128060910,2026,RAG without Forgetting: Continual Query-Infused Key Memory,0,0
+W7167924457,2026,Rank-R1: Enhancing Reasoning in LLM-based Document Rerankers via Reinforcement Learning,0,0
+W7167922683,2026,RankEvolve: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution,0,0
+W7197023394,2026,"RCT-MARS: when per-query retrieval routing fails, and what it takes to succeed",0,1
+W7119762815,2026,Re-Rankers as Relevance Judges,0,0
+W7160434960,2026,ReasonAudio: A Benchmark for Evaluating Reasoning Beyond Matching in Text-Audio Retrieval,0,0
+W4416384301,2026,ReasonEmbed: Enhanced Text Embeddings for Reasoning-Intensive Document Retrieval,0,0
+W4415994303,2026,Reasoning-Intensive Regression,0,0
+W7213588307,2026,Reasoning Quality Matters: Combating Reasoning Collapse in LLM-based Embedding Learning,0,0
+W4416182309,2026,ReasonRank: Empowering Passage Ranking with Strong Reasoning Ability,0,0
+W7214721307,2026,"Recipe-Matching, Not Equivalence",0,0
+W7166826261,2026,RECOR: Reasoning-focused Multi-turn Conversational Retrieval Benchmark,0,0
+W7252020293,2026,Recursive Dense Retrieval,0,0
+W7224819808,2026,Relevance-Guided Residual Calibration for Spectral Compression of Dense Retrieval Embeddings,0,0
+W7168398396,2026,Reproducing Adaptive Reranking for Reasoning-Intensive IR,0,0
+W7242684492,2026,Reproducing Adaptive Reranking for Reasoning-Intensive IR,0,1
+W7166805344,2026,Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems,0,0
+W7203650216,2026,Retrieval Grounding Latent Reasoning for Dense Retrieval,0,0
+W4415337432,2026,Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval,0,0
+W4417095445,2026,Revela: Dense Retriever Learning via Language Modeling,0,0
+W7168424163,2026,Revisiting Text Ranking in Deep Research,0,0
+W7162497376,2026,RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents,0,0
+W7213278429,2026,Route Me If You Can: A Benchmark for Query Reformulation Selection,0,0
+W7214710637,2026,Rubric-Calibrated Preferences: Cross-Query Calibration of LLM Judgments via Item Response Theory,0,0
+W7166655010,2026,SABER-Math: An Automated Reranking Benchmark for Mathematical Information Retrieval,0,0
+W7127882076,2026,SAGE: Benchmarking and Improving Retrieval for Deep Research Agents,0,0
+W7216217917,2026,ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research,0,0
+W7221755834,2026,SciCurateBench: Curating Experimental Data from Heterogeneous Scientific Literature with Verbal-Action Agents,0,0
+W7160630680,2026,SCRuB: Social Concept Reasoning under Rubric-Based Evaluation,0,0
+W7214336114,2026,Seek: Self-Evaluative Exploration for Knowledge Retrieval,0,0
+W7213675687,2026,Self-Evolving Search Index,0,0
+W7221784818,2026,Self-improving data synthesis can scale embedding-model adaptation across domains and tasks,0,0
+W7170855969,2026,SHIFT: Self-reconstruction Harnesses Implicit Fine-grained Thinking for Retrieval,0,0
+W7252307057,2026,"Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval",0,0
+W7223846386,2026,SkillQR: Agentic Skill Discovery for Reason-Intensive Query Rewriting,0,0
+W7214400033,2026,SmallReason-ColBERT: An Ultra-Small Late-Interaction Retriever for Reasoning Intensive Retrieval,0,0
+W7131883812,2026,SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG,0,0
+W7226027718,2026,SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models,0,0
+W7135243898,2026,Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections,0,0
+W7140828947,2026,SumRank: Aligning Summarization Models for Long-Document Listwise Reranking,0,0
+W7166827179,2026,SURE or Not? Investigating Semantic Understanding in Dense Retrieval Models,0,1
+W7222852352,2026,System1-Arena: Which Decisions Can Be Left to System 1?,0,0
+W7140098372,2026,Tackling Distractor Documents in Multi-Hop QA with Reinforcement and Curriculum Learning,0,0
+W7161025492,2026,Task-Adaptive Embedding Refinement via Test-time LLM Guidance,0,0
+W7126080494,2026,Taxonomy of the Retrieval System Framework: Pitfalls and Paradigms,0,0
+W7170293736,2026,Telco-GAIA: Bilingual Benchmark for Agents in Telecom Domain,0,0
+W7140085706,2026,Test-time Corpus Feedback: From Retrieval to RAG,0,0
+W7155379360,2026,Test-time Corpus Feedback: From Retrieval to RAG,0,1
+W7172416347,2026,Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget,0,0
+W7138363741,2026,TFRank: Think-Free Reasoning Enables Practical Pointwise LLM Ranking,0,0
+W7203490566,2026,"The Embedder's Dilemma: LLMs Are Better, but at What Cost?",0,0
+W7213344824,2026,The Magnitude Mirage: Rethinking Confidence for Reasoning-Intensive Retrieval,0,0
+W7224215093,2026,The Proceedings of the 4th Workshop on Mathematical Natural Language Processing (MathNLP 2026),0,1
+W7128609028,2026,The Wisdom of Many Queries: Complexity-Diversity Principle for Dense Retriever Training,0,0
+W7213605669,2026,Think Thrice Before Reranking: Multi-perspective Evidence and Reasoning Integration for Text Reranking,0,0
+W7241623902,2026,To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents,0,0
+W7168287878,2026,Tool-Adaptive LLM Reranker,0,0
+W7154449421,2026,Towards Platonic Representation for Table Reasoning: A Foundation for Permutation-Invariant Retrieval,0,0
+W7236320520,2026,TUSI: A Citation-Grounded Graph-Based Benchmark for Retrieval-Augmented Generation in Persian Legal Question Answering,0,0
+W7140115539,2026,Tutorial on Reasoning for IR & IR for Reasoning,1,0
+W7223261161,2026,ULME: Predictive Coupling for Mutually Reinforcing Embedding and Language Modeling,0,0
+W7241585195,2026,UniCoRn: A Benchmark for Unified Compression and Reranking,0,0
+W7131420868,2026,Unlocking Multimodal Document Intelligence: From Current Triumphs to Future Frontiers of Visual Document Retrieval,0,0
+W7166804103,2026,ViDoRe V3: A Comprehensive Evaluation of Retrieval Augmented Generation in Complex Real-World Scenarios,0,0
+W7242747581,2026,"Visual Uncertainty in the Loop: Modeling, Interpretation, and Action",0,1
+W7164048559,2026,When Should Queries Be Decomposed? A Stage-Aware Study of Query Decomposition for Multi-Condition Retrieval,0,0
+W7158084841,2026,Where Relevance Emerges: A Layer-Wise Study of Internal Attention for Zero-Shot Re-Ranking,0,0
+W7128609912,2026,With Argus Eyes: Assessing Retrieval Gaps via Uncertainty Scoring to Detect and Remedy Retrieval Blind Spots,0,0
+W7162786266,2026,Xetrieval: Explaining Dense Retrieval through Feature Elicitation,0,0

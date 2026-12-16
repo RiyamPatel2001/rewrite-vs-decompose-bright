@@ -1,0 +1,21 @@
+# Local LLMs for query rewriting, run natively with mlx-lm (text-only).
+# Both are mlx-vlm conversions of the post-trained (chat) Qwen3.5 models; the files
+# include vision-tower weights, which mlx-lm's qwen3_5 sanitize() drops on load.
+models:
+  qwen3.5-4b:
+    repo: mlx-community/Qwen3.5-4B-MLX-4bit
+    revision: 32f3e8ecf65426fc3306969496342d504bfa13f3
+    upstream_repo: Qwen/Qwen3.5-4B          # tokenizer reference only; weights not downloaded
+    upstream_revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+  qwen3.5-9b:
+    repo: mlx-community/Qwen3.5-9B-MLX-4bit
+    revision: 938d8919941c6e7efd3c7150eff7fe9d12afa631
+    upstream_repo: Qwen/Qwen3.5-9B
+    upstream_revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+generation:
+  sampler: greedy        # mlx-lm default (argmax); Qwen's recommended sampling is not used
+  enable_thinking: false
+  seed: 0
+load_check:
+  max_tokens: 256
+  output_dir: experiments/results/llm_load_check

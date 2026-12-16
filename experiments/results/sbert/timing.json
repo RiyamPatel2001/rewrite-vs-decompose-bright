@@ -1,0 +1,144 @@
+{
+  "config": {
+    "name": "sbert_bright",
+    "data_config": "experiments/configs/bright_data.yaml",
+    "model": {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "max_seq_length": 384,
+      "dim": 768
+    },
+    "encode": {
+      "device": "mps",
+      "batch_size": 128,
+      "normalize_embeddings": true,
+      "instruction": "none",
+      "seed": 0
+    },
+    "similarity": "sklearn cosine_similarity",
+    "shard_size": 12800,
+    "cache_root": "~/research/codeqa/.cache/embeddings/sbert",
+    "cache_verify": {
+      "sample_size": 512,
+      "seed": 0,
+      "max_abs_diff": 0.001
+    },
+    "top_k": 100,
+    "output_dir": "experiments/results/sbert",
+    "timing": {
+      "sample_size": 1000,
+      "seed": 0
+    },
+    "published_ndcg_at_10": {
+      "leetcode": 26.4,
+      "stackoverflow": 11.0
+    }
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T07:58:24+00:00",
+    "git_commit": "0c1380157e0ab953094a93be9879f07c72fbd668",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.27.1",
+      "torch": "2.15.0"
+    }
+  },
+  "peak_rss_gb": 5.1510772705078125,
+  "domains": {
+    "leetcode": {
+      "documents": 413932,
+      "sample_size": 1000,
+      "sample_seed": 0,
+      "sample_encode_s": 23.771031167008914,
+      "sample_docs_per_s": 42.068010974125066,
+      "estimate_full_min_by_count": 163.99317455037223,
+      "estimate_full_min_by_tokens": 158.9750341497484,
+      "token_lengths_corpus": {
+        "mean": 292.7473836282288,
+        "median": 186.0,
+        "p90": 590.0,
+        "frac_truncated": 0.20275794091783192,
+        "mean_truncated_len": 214.34410241295672
+      },
+      "token_lengths_sample": {
+        "mean": 310.992,
+        "median": 197.0,
+        "p90": 641.2,
+        "frac_truncated": 0.236,
+        "mean_truncated_len": 221.11
+      },
+      "full_corpus_tokenize_s": 18.020181624917313,
+      "embedding_shape": [
+        1000,
+        768
+      ],
+      "mps_driver_allocated_gb": 6.25262451171875,
+      "corpus_source": {
+        "dataset": "xlangai/BRIGHT",
+        "file": "documents/leetcode-00000-of-00001.parquet",
+        "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+        "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+        "file_sha256": "a31aa55116b5ea9e31cd5ca6117a5822a9ba64d1e63dda463b0908859cbba240"
+      }
+    },
+    "stackoverflow": {
+      "documents": 107081,
+      "sample_size": 1000,
+      "sample_seed": 0,
+      "sample_encode_s": 19.135673332959414,
+      "sample_docs_per_s": 52.25841717717835,
+      "estimate_full_min_by_count": 34.15111726944378,
+      "estimate_full_min_by_tokens": 35.39974444977395,
+      "token_lengths_corpus": {
+        "mean": 607.0445550564526,
+        "median": 117.0,
+        "p90": 1565.0,
+        "frac_truncated": 0.42763889018593404,
+        "mean_truncated_len": 194.98971806389557
+      },
+      "token_lengths_sample": {
+        "mean": 576.695,
+        "median": 99.5,
+        "p90": 1552.2,
+        "frac_truncated": 0.403,
+        "mean_truncated_len": 188.112
+      },
+      "full_corpus_tokenize_s": 8.193983208038844,
+      "embedding_shape": [
+        1000,
+        768
+      ],
+      "mps_driver_allocated_gb": 7.37762451171875,
+      "corpus_source": {
+        "dataset": "xlangai/BRIGHT",
+        "file": "documents/stackoverflow-00000-of-00001.parquet",
+        "requested_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+        "resolved_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+        "file_sha256": "d54559692f925666c3c6b1d33a696a64ef324cf5aaeff9d6f4d11fba5cd5ac8b"
+      }
+    }
+  }
+}

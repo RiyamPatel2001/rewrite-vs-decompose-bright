@@ -1,0 +1,34 @@
+# Generation study (experiments/protocol.md, "Generation study").
+data_config: experiments/configs/bright_data.yaml
+labels: main
+leetcodedataset:
+  repo: newfacade/LeetCodeDataset
+  revision: 215604aeed660029df7de2fea5a4d7b6ed476a08
+  files: [LeetCodeDataset-train.jsonl, LeetCodeDataset-test.jsonl]
+matching:
+  fuzzy_min_ratio: 0.90
+sandbox:
+  dockerfile: experiments/configs/sandbox.Dockerfile
+  image_tag: codeqa-sandbox:1
+  base_image: python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+  pinned_packages: {sortedcontainers: 2.4.0}
+  timeout_s: 30
+  cpus: 1
+  memory: 512m
+  pids_limit: 128
+  tmpfs_size: 64m
+output_dir: experiments/results/generation
+llm_config: experiments/configs/llm.yaml
+r3_run: experiments/results/rrf_bm25_sbert   # <domain>/run.json, fused R3 (original query), committed
+study:
+  domains: [leetcode, stackoverflow]
+  sample: {size: 50, seed: 0}
+  hand_check: {per_condition: 10, seed: 1}
+  answer_model: qwen3.5-4b
+  answer_max_new_tokens: 2048   # protocol amendment (was 1,024)
+  doc_max_tokens: 1200
+  docs_per_condition: 5
+  judge_model: qwen3.5-9b
+  judge_max_new_tokens: 8
+  judge_order_seed: 0
+  bootstrap: {resamples: 10000, seed: 0}

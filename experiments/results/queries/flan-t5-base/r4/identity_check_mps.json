@@ -1,0 +1,116 @@
+{
+  "flan": {
+    "model": "google/flan-t5-base",
+    "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+    "source": "app/featurization/feature_pipeline_bright.py (QueryReformulator.reformulate_query)",
+    "dtype": "float32",
+    "original_dtype": "float16",
+    "device": "mps",
+    "query_chars": 300,
+    "input_max_length": 512,
+    "output_max_length": 100,
+    "num_beams": 4,
+    "early_stopping": true,
+    "do_sample": false,
+    "fallback_chars": 200,
+    "identity_check_queries": 10
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T16:34:38+00:00",
+    "git_commit": "26be8c8c648cac166c4291dbe5a272577cc46721",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "torch": "2.15.0",
+      "transformers": "5.27.1"
+    }
+  },
+  "domain": "leetcode",
+  "query_ids": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "identical": true,
+  "differing_query_ids": [],
+  "outputs": [
+    {
+      "id": "0",
+      "run1": "How much water can trap after raining?",
+      "run2": "How much water can trap after raining?"
+    },
+    {
+      "id": "1",
+      "run1": "a, b, c, d",
+      "run2": "a, b, c, d"
+    },
+    {
+      "id": "2",
+      "run1": "0",
+      "run2": "0"
+    },
+    {
+      "id": "3",
+      "run1": "1",
+      "run2": "1"
+    },
+    {
+      "id": "4",
+      "run1": "0",
+      "run2": "0"
+    },
+    {
+      "id": "5",
+      "run1": "What are the numCourses courses you have to take?",
+      "run2": "What are the numCourses courses you have to take?"
+    },
+    {
+      "id": "6",
+      "run1": "What are the numCourses courses you have to take?",
+      "run2": "What are the numCourses courses you have to take?"
+    },
+    {
+      "id": "7",
+      "run1": "the outer contour of the silhouette formed by all the buildings in that city",
+      "run2": "the outer contour of the silhouette formed by all the buildings in that city"
+    },
+    {
+      "id": "8",
+      "run1": "**Example 1:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Output:**",
+      "run2": "**Example 1:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Input:** **Output:**"
+    },
+    {
+      "id": "9",
+      "run1": "How many citations did a researcher receive for their ith paper?",
+      "run2": "How many citations did a researcher receive for their ith paper?"
+    }
+  ]
+}

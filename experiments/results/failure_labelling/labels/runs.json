@@ -1,0 +1,23 @@
+{
+  "note": "See experiments/protocol.md, Failure labelling and its amendment. Disagreements are not edited.",
+  "files": {
+    "labels_round1.csv": {
+      "run": "A",
+      "annotator": "LLM",
+      "model_id": "claude-opus-5-5",
+      "environment": "Claude Code",
+      "queries": 60,
+      "isolation_from_key_enforced": false,
+      "copied_from": "experiments/results/failure_labelling/export/labels_round1.csv",
+      "sha256": "207ea59fdbec32f01eb0421f7d1fd02f2d8b6c5fd680c9f9d78d372be613db0a"
+    },
+    "labels_round2.csv": {
+      "annotator": "author",
+      "queries": 20,
+      "saw_model_labels": false,
+      "copied_from": "experiments/results/failure_labelling/export/labels_round2.csv",
+      "sha256": "00e2a71a3a5835bfeaf77ca2f1405df0c3b22097cff63c4fda57ebab8bce7fd4"
+    }
+  },
+  "runs_not_used": "llm_annotations/ is not used. There is no run B."
+}

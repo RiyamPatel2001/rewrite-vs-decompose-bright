@@ -1,0 +1,17 @@
+# BM25 baseline, replicating BRIGHT's retrieval_bm25 (retrievers.py, xlang-ai/BRIGHT@d99e8391).
+name: bm25_bright
+data_config: experiments/configs/bright_data.yaml
+retriever:
+  analyzer: pyserini analysis.get_lucene_analyzer() defaults (en, porter stemming, stopwords)
+  model: gensim LuceneBM25Model, applied to documents and to the query
+  index: gensim SparseMatrixSimilarity, normalize_queries=False, normalize_documents=False
+  k1: 0.9
+  b: 0.4
+  query_field: query   # never reasoning
+top_k: 100
+output_dir: experiments/results/bm25
+# Source: BRIGHT (Su et al., ICLR 2025), Table 2, BM25 with original queries.
+# Predates the 2026-11-07 label corrections, so compare StackOverflow on pre_2026_11_07.
+published_ndcg_at_10:
+  leetcode: 24.4
+  stackoverflow: 18.4

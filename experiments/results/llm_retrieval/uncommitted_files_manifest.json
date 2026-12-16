@@ -1,0 +1,447 @@
+{
+  "patterns": [
+    "**/run.json",
+    "**/subqueries/*.json"
+  ],
+  "num_files": 82,
+  "total_bytes": 110758841,
+  "metadata": {
+    "created_utc": "2026-12-12T18:58:50+00:00",
+    "git_commit": "579e8e9c9933c4d7bd56e7159aac481b826406d4",
+    "git_dirty": true,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  },
+  "files": [
+    {
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/bm25/leetcode/run.json",
+      "bytes": 824450,
+      "sha256": "11fc784d46957e4680acbef413714e053bc98473e06e0b1e7441cbde8afebfd4"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/bm25/stackoverflow/run.json",
+      "bytes": 821094,
+      "sha256": "ec21d4df2a7e778e0d811ea241a98730206f2a2891751c068feba01ad8b3eadd"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/fused/leetcode/run.json",
+      "bytes": 846565,
+      "sha256": "214c8bfac86c8ad9fc75e1ca7a18110440b6d0ca7359a8ddfcf22ee76794a2c6"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/fused/stackoverflow/run.json",
+      "bytes": 848691,
+      "sha256": "7f67e4125cc8b85379090a14d1d307d83703f9da55ed2829762b7808c2257f15"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/sbert/leetcode/run.json",
+      "bytes": 839148,
+      "sha256": "7e92a5d183d38c3c297589c52010469af8f1e3243f86284ad20582695847e824"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/flan-t5-base/r4/sbert/stackoverflow/run.json",
+      "bytes": 842881,
+      "sha256": "c7fb9b591dc0333874b1363aae05ed671c3e6b2af262623750e23c30ec8ee858"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/bm25/leetcode/run.json",
+      "bytes": 816455,
+      "sha256": "e54d2a02ace18f941ab1f1b156c53b2eef5170f509b5c0692d636bbfc36aafc6"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/bm25/stackoverflow/run.json",
+      "bytes": 805330,
+      "sha256": "205797a0eba5937baa68dc95394ad5c7feb4865ba6052e1e4e7f47a96dd83981"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/fused/leetcode/run.json",
+      "bytes": 837429,
+      "sha256": "6531ab39f524c6c0530c81f6638b05bcb38c950a303adb155b38eb1201c87329"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/fused/stackoverflow/run.json",
+      "bytes": 835888,
+      "sha256": "bdca08005fb2e5e1066bd251096ddc3f389472124cfbf0e6450fd43594c75dbb"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/sbert/leetcode/run.json",
+      "bytes": 823378,
+      "sha256": "183a806d30567e4ac29da636a342ea1e1f2211e71f446ad89622d0c2e313a847"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5/sbert/stackoverflow/run.json",
+      "bytes": 831891,
+      "sha256": "02521e3844fda6c13ffad1b71f3fdf693eeba9240e849acf44957118adbf2976"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5_nonum/bm25/leetcode/run.json",
+      "bytes": 821487,
+      "sha256": "00d64f6af9d8f2fc5650586c482cc986fce400fce5f99e35d50e4ebb46b571c7"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5_nonum/fused/leetcode/run.json",
+      "bytes": 840708,
+      "sha256": "008242d139dc4e1b24286b822a7dd67527a74e8197b8e62f70b58742ad1712f7"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5_nonum/sbert/leetcode/run.json",
+      "bytes": 823853,
+      "sha256": "4d5ff5c95ac9b96153b062271c2d458361617673f56cd7adb1edc63ed7906d6f"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/bm25/leetcode/run.json",
+      "bytes": 815564,
+      "sha256": "4b80e536b79f3587d6c199fdf8078bb0afa6e04cad5eb98bfab0a660e8a77fcc"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/bm25/stackoverflow/run.json",
+      "bytes": 800583,
+      "sha256": "7aef3adb70ffb136fccba24346c1e83275d4feb3b14138364e6da4267dfc6221"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/fused/leetcode/run.json",
+      "bytes": 834306,
+      "sha256": "b6ec85ee5427a6796404b562a6e0b5dddafb735a479834e9ff92c685194017ae"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/fused/stackoverflow/run.json",
+      "bytes": 835877,
+      "sha256": "9f9a979fb09ec3c01c1809990f2f8a18e6eaadd993303d731518790ec1d9a990"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/sbert/leetcode/run.json",
+      "bytes": 819622,
+      "sha256": "176a7d44b2f8fcfa4331c2d55bbecbd7b9f0f97d684168718566cd2aa08e469e"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b/sbert/stackoverflow/run.json",
+      "bytes": 832877,
+      "sha256": "c56c9174073b3e9854578d3cbe57d44281bba88423879308e4165b825834ecec"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b_nonum/bm25/leetcode/run.json",
+      "bytes": 817439,
+      "sha256": "469f6302667f28de6e2287bae89acd48a3ebf6b75918045d281c0e01875869f4"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b_nonum/fused/leetcode/run.json",
+      "bytes": 835560,
+      "sha256": "e2a90aa6d45fa45302f24f81f35d64b330dd4fa655724c6180585a4ed3731949"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r5b_nonum/sbert/leetcode/run.json",
+      "bytes": 819821,
+      "sha256": "44bfa7f999fed749187027f8d0441f4cdfa107ba692c022e6f68a02f49bbcfb2"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/bm25/leetcode/run.json",
+      "bytes": 854912,
+      "sha256": "ecfb7151921dd48a8bb413fa95965599e878de1ef5cda0f29388f35f5f94f3be"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/bm25/stackoverflow/run.json",
+      "bytes": 831929,
+      "sha256": "46090e8b762f1c4a4105d32d1e1e4dd2e1086b80e48a1832ed0e206826d25a9e"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/fused/leetcode/run.json",
+      "bytes": 848976,
+      "sha256": "3345cc92beec2f334c7164619a59237bef45df3f3acd67cf468c173553f3e5f0"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/fused/stackoverflow/run.json",
+      "bytes": 841846,
+      "sha256": "95e372b08a3278aa6217048df4b00bc4ce35a403805a91e8f79c66dfecdd8462"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/sbert/leetcode/run.json",
+      "bytes": 847289,
+      "sha256": "1003b133d5c5535efda3b48058ebe7b942abb9063760d8e567d9199f5ab2fd08"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/sbert/stackoverflow/run.json",
+      "bytes": 850366,
+      "sha256": "db0d0e295c01c152121510fc9b2dd55fae122c2a66b65c389e3437840fa49bad"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/subqueries/leetcode.json",
+      "bytes": 4938509,
+      "sha256": "63e19c5af65370bc6ba0d8af3a990de70320b891b6b2f373171af9e5782f5de2"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r6/subqueries/stackoverflow.json",
+      "bytes": 5298040,
+      "sha256": "085732a8785983c3f76c59560f22b0df0b9018abceb977a3848e5b516394e79c"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/bm25/leetcode/run.json",
+      "bytes": 850292,
+      "sha256": "849994656f629514ec05ab9081a3f0a1bdf4c3a553dc15828234205a5c988798"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/bm25/stackoverflow/run.json",
+      "bytes": 831878,
+      "sha256": "481c0cab6ae5654ec3a83c9681f803ce6429ab49079c26f060b51bcdd13eef6d"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/fused/leetcode/run.json",
+      "bytes": 847570,
+      "sha256": "a40a327aa8867f52ee857d9442b3fd9c5b86ad05c528366f80e6f737b23a7650"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/fused/stackoverflow/run.json",
+      "bytes": 836634,
+      "sha256": "99035b1144caf354b4dbed939211784c24658f43e122058455ff6c44e2e6f35f"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/sbert/leetcode/run.json",
+      "bytes": 849196,
+      "sha256": "868d56c94cf913d2fff28569d50200f4a15babdb24d590bb39b238b295c5059f"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/sbert/stackoverflow/run.json",
+      "bytes": 845088,
+      "sha256": "c1ad50c6dc34b110600212d5a2f27217976859183982f2cf4cb98e7a789f33f5"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/subqueries/leetcode.json",
+      "bytes": 4865864,
+      "sha256": "4618c9bc77ae36a75f6940971ec4da89e37d21b0efc64d655d98875546184868"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7/subqueries/stackoverflow.json",
+      "bytes": 5203772,
+      "sha256": "4083742637e1c438c66e371b7379be43df3a9486c9ceac210e9f6a25566cb687"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7_nonum/bm25/leetcode/run.json",
+      "bytes": 856135,
+      "sha256": "626f5cb620929820b7a53611e86f1610633abdd289f5947b69d4a0adbb61b60a"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7_nonum/fused/leetcode/run.json",
+      "bytes": 850673,
+      "sha256": "dae676b180ad96092d8c0f968d4a6a6fd8feedf6e40074576e9403b9385d7f9e"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7_nonum/sbert/leetcode/run.json",
+      "bytes": 849364,
+      "sha256": "15569ca7ca3557bebfa9840eea614078045df643d06b97ee426bf649e6795619"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-4b/r7_nonum/subqueries/leetcode.json",
+      "bytes": 4887466,
+      "sha256": "47c025fe319e6f0d244828117df804fb1e457b82a6abfdff221ce5402e782b35"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/bm25/leetcode/run.json",
+      "bytes": 815731,
+      "sha256": "0b7133d14783c9f152ff4039757f727a4e9a8602c16f147ee625da2acfed9433"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/bm25/stackoverflow/run.json",
+      "bytes": 806652,
+      "sha256": "063637ce693700432f0e52da4177f18723f22e251817440da17d43a7b5920d99"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/fused/leetcode/run.json",
+      "bytes": 833889,
+      "sha256": "1f3b0728bbe59b711941217cc890caf343927ae28e0513ed78a0309bb6c7988d"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/fused/stackoverflow/run.json",
+      "bytes": 837109,
+      "sha256": "dd3f53a64f0d0463284aa75f5c43fa6d8a3e16b0e91f9cd3e08028b23c202c64"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/sbert/leetcode/run.json",
+      "bytes": 818664,
+      "sha256": "3941fcebdbe66b2291f79c0bcb21c29e40e330b50ea267dc27ba4827339ac0cb"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5/sbert/stackoverflow/run.json",
+      "bytes": 830598,
+      "sha256": "cee837ffbd2214baf3d8705f94e1092ff6b9d4084065e0a4a51852bdc1c747ff"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5_nonum/bm25/leetcode/run.json",
+      "bytes": 821802,
+      "sha256": "476d3b1b7ffb20a18088281fdff8aa42e916c2b1ded03d70c625b547349e2c45"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5_nonum/fused/leetcode/run.json",
+      "bytes": 838429,
+      "sha256": "de9d60d23211a26d2d6a72a978f3c738e50f2f94c0570b27c9b664d4ac2bc1a9"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5_nonum/sbert/leetcode/run.json",
+      "bytes": 821122,
+      "sha256": "725c14f585aa58c23878780415fdbb63d805050071f6a253b04015655494a43e"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/bm25/leetcode/run.json",
+      "bytes": 817704,
+      "sha256": "06e40e6583d37732bc99d3285e0abbc96ef2b58edc761cbcdcd28c40586846e9"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/bm25/stackoverflow/run.json",
+      "bytes": 799167,
+      "sha256": "fa21c8fff89f6a1daa7ee2fb8d4a4c36b411ced094a99ee942c6ed7948be304f"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/fused/leetcode/run.json",
+      "bytes": 835455,
+      "sha256": "6ed126069cfce68feb5c76e280e2354e4258434161040dfdf376aeb5f335cbc1"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/fused/stackoverflow/run.json",
+      "bytes": 836512,
+      "sha256": "554ad6e82af0f894dd37b080dba739d5ea54b4d263fa4cd0a7fb60cab7529857"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/sbert/leetcode/run.json",
+      "bytes": 817799,
+      "sha256": "e817bf39a8c79c44b7574abec10203aba30d0be3a975f62e537ad03cba50e3fb"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b/sbert/stackoverflow/run.json",
+      "bytes": 834733,
+      "sha256": "3696fca51baf5eb6ae9d8284f2ddc79490e97741970c61c65ac6e963de59ff3c"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b_nonum/bm25/leetcode/run.json",
+      "bytes": 817816,
+      "sha256": "91cea820e9c800a25d8751627197648d1e452fce95ce08237d731921f9f63a3f"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b_nonum/fused/leetcode/run.json",
+      "bytes": 835472,
+      "sha256": "8aefaafed725468da37b18a10fc0f7545d653e94cb9b3381aa0e90a4b96e5619"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r5b_nonum/sbert/leetcode/run.json",
+      "bytes": 817780,
+      "sha256": "9d3ade99525736a2f228441946353d001d421f362399c8c0513e513b9e423244"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/bm25/leetcode/run.json",
+      "bytes": 856128,
+      "sha256": "efbfaea7775514ac6f2cab53c3c36e438e49f2f4f11e6d1449ff3fe46bfcb658"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/bm25/stackoverflow/run.json",
+      "bytes": 829339,
+      "sha256": "04c3cca0f13fe708fb4d24118ab4dae2fbbe97c25ec90145ae2c9646f32e9c6c"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/fused/leetcode/run.json",
+      "bytes": 850786,
+      "sha256": "d57aaf3c88b6621013e2a544bb6b100af7aab2c61ee547412f5ce0115a20002b"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/fused/stackoverflow/run.json",
+      "bytes": 838130,
+      "sha256": "13965870043c3967398714f4e3c2a3eabc4d4212ea54e4aa3acbefc54b39df97"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/sbert/leetcode/run.json",
+      "bytes": 850229,
+      "sha256": "09e0dd97bd960a8da6daf3ee737ca7e4cc285989ec9b92cc3173c0786585d8e4"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/sbert/stackoverflow/run.json",
+      "bytes": 845922,
+      "sha256": "785d46ffbb738d7cce7f5319a38003f0ae734907c4ffb84383f337fc0884c318"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/subqueries/leetcode.json",
+      "bytes": 4964546,
+      "sha256": "9faec657d8bfc97acc38850ab26e0faad91b47ee411e35898fdbe79394044561"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r6/subqueries/stackoverflow.json",
+      "bytes": 5261241,
+      "sha256": "2f08e17c75915f729867c4ba6b44638e9ef12d3e4bbe3b4f3c47a36e8ac74f24"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/bm25/leetcode/run.json",
+      "bytes": 855464,
+      "sha256": "ae743e47e9667cdbdd81b0accb8290133ea8787709eb6020da66a8cb7e666c8d"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/bm25/stackoverflow/run.json",
+      "bytes": 835467,
+      "sha256": "6299d3b808d8f5f850890a2c3a8e58a15d12375f4687a49ffde546e4d19c33b9"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/fused/leetcode/run.json",
+      "bytes": 850444,
+      "sha256": "c935f3895c300d518342a0e60298d1397079f3255286e62a0d85a03ad7ffb698"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/fused/stackoverflow/run.json",
+      "bytes": 842926,
+      "sha256": "f75269863d01d0eb95d8d888ab209444e44bd18cd4d78a8e63407f47b41c6be6"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/sbert/leetcode/run.json",
+      "bytes": 848489,
+      "sha256": "6cd1df9011152dc2a8f276a155174f8aff7f2d51e60a75826c596dc29ebff1bd"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/sbert/stackoverflow/run.json",
+      "bytes": 846643,
+      "sha256": "7878772ce9d07a34ee2b60a4e391fdb072ff998114eca75ad035b257ef355f1f"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/subqueries/leetcode.json",
+      "bytes": 4964931,
+      "sha256": "2b5665e14b0dc4500f207ca137c619b578243334840ef3ab42e51992c1cea016"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7/subqueries/stackoverflow.json",
+      "bytes": 5291891,
+      "sha256": "b7436d5a31cea6752dffcd692a5ebe179d2a81259b87c787345dfb936621a1bb"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7_nonum/bm25/leetcode/run.json",
+      "bytes": 858334,
+      "sha256": "e9d9955d2b8a4205570784e7b7de2b8ee656060b71fea206baf5a7880158e1d6"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7_nonum/fused/leetcode/run.json",
+      "bytes": 851974,
+      "sha256": "065bcc7be800dace3d8998e362ff4043a493af9cd0630be94f3a7064a1cee793"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7_nonum/sbert/leetcode/run.json",
+      "bytes": 848526,
+      "sha256": "babce828313b75d6449e72d6397ec68b5efd28d8c78cf118b33caed51552d772"
+    },
+    {
+      "path": "experiments/results/llm_retrieval/qwen3.5-9b/r7_nonum/subqueries/leetcode.json",
+      "bytes": 4974301,
+      "sha256": "02f7d2a9c2660df9b530c07cf0ce97dea88235c9a009cb6839b5f221980de329"
+    }
+  ]
+}

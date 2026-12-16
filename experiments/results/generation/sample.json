@@ -1,0 +1,267 @@
+{
+  "kind": "drawn",
+  "rule": "experiments/protocol.md, Generation study",
+  "sample_rule": {
+    "size": 50,
+    "seed": 0
+  },
+  "population_size": {
+    "leetcode": 131,
+    "stackoverflow": 117
+  },
+  "sampled_in_draw_order": {
+    "leetcode": [
+      "6",
+      "131",
+      "119",
+      "77",
+      "78",
+      "99",
+      "10",
+      "49",
+      "9",
+      "26",
+      "54",
+      "82",
+      "61",
+      "33",
+      "117",
+      "48",
+      "3",
+      "2",
+      "67",
+      "93",
+      "1",
+      "71",
+      "110",
+      "60",
+      "91",
+      "38",
+      "65",
+      "132",
+      "19",
+      "92",
+      "133",
+      "116",
+      "0",
+      "102",
+      "31",
+      "23",
+      "101",
+      "141",
+      "56",
+      "107",
+      "115",
+      "59",
+      "88",
+      "69",
+      "134",
+      "40",
+      "75",
+      "111",
+      "63",
+      "128"
+    ],
+    "stackoverflow": [
+      "5",
+      "108",
+      "82",
+      "57",
+      "60",
+      "92",
+      "8",
+      "35",
+      "103",
+      "19",
+      "40",
+      "62",
+      "46",
+      "24",
+      "73",
+      "36",
+      "2",
+      "101",
+      "50",
+      "75",
+      "1",
+      "55",
+      "88",
+      "43",
+      "74",
+      "29",
+      "49",
+      "109",
+      "13",
+      "72",
+      "110",
+      "3",
+      "0",
+      "81",
+      "22",
+      "17",
+      "79",
+      "116",
+      "107",
+      "87",
+      "52",
+      "45",
+      "70",
+      "53",
+      "111",
+      "31",
+      "59",
+      "89",
+      "48",
+      "105"
+    ]
+  },
+  "hand_check_items": [
+    {
+      "condition": "C",
+      "query_id": "43"
+    },
+    {
+      "condition": "A",
+      "query_id": "55"
+    },
+    {
+      "condition": "B",
+      "query_id": "36"
+    },
+    {
+      "condition": "A",
+      "query_id": "8"
+    },
+    {
+      "condition": "C",
+      "query_id": "92"
+    },
+    {
+      "condition": "A",
+      "query_id": "36"
+    },
+    {
+      "condition": "B",
+      "query_id": "108"
+    },
+    {
+      "condition": "C",
+      "query_id": "105"
+    },
+    {
+      "condition": "C",
+      "query_id": "46"
+    },
+    {
+      "condition": "B",
+      "query_id": "79"
+    },
+    {
+      "condition": "C",
+      "query_id": "1"
+    },
+    {
+      "condition": "B",
+      "query_id": "0"
+    },
+    {
+      "condition": "C",
+      "query_id": "89"
+    },
+    {
+      "condition": "C",
+      "query_id": "81"
+    },
+    {
+      "condition": "C",
+      "query_id": "82"
+    },
+    {
+      "condition": "B",
+      "query_id": "116"
+    },
+    {
+      "condition": "B",
+      "query_id": "8"
+    },
+    {
+      "condition": "A",
+      "query_id": "108"
+    },
+    {
+      "condition": "A",
+      "query_id": "0"
+    },
+    {
+      "condition": "B",
+      "query_id": "55"
+    },
+    {
+      "condition": "C",
+      "query_id": "62"
+    },
+    {
+      "condition": "B",
+      "query_id": "74"
+    },
+    {
+      "condition": "A",
+      "query_id": "31"
+    },
+    {
+      "condition": "A",
+      "query_id": "45"
+    },
+    {
+      "condition": "C",
+      "query_id": "5"
+    },
+    {
+      "condition": "A",
+      "query_id": "75"
+    },
+    {
+      "condition": "B",
+      "query_id": "107"
+    },
+    {
+      "condition": "A",
+      "query_id": "46"
+    },
+    {
+      "condition": "A",
+      "query_id": "107"
+    },
+    {
+      "condition": "B",
+      "query_id": "53"
+    }
+  ],
+  "metadata": {
+    "created_utc": "2026-12-13T19:32:27+00:00",
+    "git_commit": "f5b2649ddd8b53e90946d2123ad992631149c5a1",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    }
+  }
+}

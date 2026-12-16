@@ -1,0 +1,14 @@
+# R3: reciprocal rank fusion of the saved BM25 and SBERT top-100 runs. No tuning:
+# k=60 is the value from Cormack et al. (2009). Nothing is re-retrieved.
+name: rrf_bm25_sbert
+data_config: experiments/configs/bright_data.yaml
+fusion:
+  method: reciprocal rank fusion, exact fractions, absent from a list -> no contribution
+  k: 60
+  weights: none   # equal
+inputs:             # <name>: directory holding run.json and metrics.json per domain
+  bm25: experiments/results/bm25
+  sbert: experiments/results/sbert
+top_k: 100
+output_dir: experiments/results/rrf_bm25_sbert
+# BRIGHT reports no BM25+SBERT fusion, so there is no published number to compare with.

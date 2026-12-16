@@ -1,0 +1,81 @@
+{
+  "flan": {
+    "model": "google/flan-t5-base",
+    "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+    "source": "app/featurization/feature_pipeline_bright.py (QueryReformulator.reformulate_query)",
+    "dtype": "float32",
+    "original_dtype": "float16",
+    "device": "mps",
+    "query_chars": 300,
+    "input_max_length": 512,
+    "output_max_length": 100,
+    "num_beams": 4,
+    "early_stopping": true,
+    "do_sample": false,
+    "fallback_chars": 200,
+    "identity_check_queries": 10
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T16:35:15+00:00",
+    "git_commit": "26be8c8c648cac166c4291dbe5a272577cc46721",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "torch": "2.15.0",
+      "transformers": "5.27.1"
+    }
+  },
+  "results": [
+    {
+      "question": 0,
+      "raw": "How can I find the minimum number of conference rooms needed?",
+      "queries": [
+        "How can I find the minimum number of conference rooms needed?"
+      ],
+      "fallback": false,
+      "finish_reason": "stop",
+      "generation_tokens": 13
+    },
+    {
+      "question": 1,
+      "raw": "What could be stripping the token or the session cookie",
+      "queries": [
+        "What could be stripping the token or the session cookie"
+      ],
+      "fallback": false,
+      "finish_reason": "stop",
+      "generation_tokens": 12
+    },
+    {
+      "question": 2,
+      "raw": "In pandas, after a groupby on two columns followed by sum(), my result has a MultiIndex and I can no longer access the grouping columns by name. How do I get them back as regular columns?",
+      "queries": [
+        "In pandas, after a groupby on two columns followed by sum(), my result has a MultiIndex and I can no longer access the grouping columns by name. How do I get them back as regular columns?"
+      ],
+      "fallback": false,
+      "finish_reason": "stop",
+      "generation_tokens": 49
+    }
+  ]
+}

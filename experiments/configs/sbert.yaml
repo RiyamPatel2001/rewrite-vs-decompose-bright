@@ -1,0 +1,36 @@
+# SBERT baseline, replicating BRIGHT's retrieval_sbert_bge with model_id="sbert"
+# (retrievers.py, xlang-ai/BRIGHT@d99e8391; configs/sbert/*.json have no instructions).
+name: sbert_bright
+data_config: experiments/configs/bright_data.yaml
+model:
+  id: sentence-transformers/all-mpnet-base-v2
+  revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+  max_seq_length: 384   # model default; asserted on load, never overridden
+  dim: 768
+encode:
+  device: mps           # no CPU fallback
+  batch_size: 128
+  normalize_embeddings: true
+  instruction: none
+  seed: 0
+similarity: sklearn cosine_similarity
+# One embedding per document (no chunking). Corpus is put in sentence-transformers'
+# own length order and cut into shards of whole batches, so batches match one encode call.
+shard_size: 12800
+cache_root: ~/research/codeqa/.cache/embeddings/sbert
+# Before reusing cached shards: content hash must match, and a fixed-seed sample is
+# re-encoded and compared with the cached rows (different batch padding -> tiny diffs).
+cache_verify:
+  sample_size: 512
+  seed: 0
+  max_abs_diff: 1.0e-3
+top_k: 100
+output_dir: experiments/results/sbert
+timing:
+  sample_size: 1000
+  seed: 0
+# Source: BRIGHT (Su et al., ICLR 2025), Table 2, SBERT with original queries.
+# Predates the 2026-11-07 label corrections, so compare StackOverflow on pre_2026_11_07.
+published_ndcg_at_10:
+  leetcode: 26.4
+  stackoverflow: 11.0

@@ -1,0 +1,255 @@
+{
+  "domain": "stackoverflow",
+  "r3_check": {
+    "bm25": {
+      "queries": 117,
+      "mismatched": []
+    },
+    "sbert": {
+      "queries": 117,
+      "mismatched": []
+    },
+    "fused": {
+      "queries": 117,
+      "mismatched": []
+    }
+  },
+  "nonum": {},
+  "query_sources": {
+    "flan-t5-base/r4": {
+      "file": "experiments/results/queries/flan-t5-base/r4/stackoverflow.jsonl",
+      "sha256": "e6aa70782924225ae30914d3df30cd41bae2b4ad2b7c64ff0f69bdf483949a2d",
+      "config_hash": "887d4f77866fcef3dd9fad074baabb7cb3f11a2a76d7878c8413831dc52ad3b6",
+      "generated_at_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8"
+    },
+    "qwen3.5-4b/r5": {
+      "file": "experiments/results/queries/qwen3.5-4b/r5/stackoverflow.jsonl",
+      "sha256": "0791288acb7bba6fe5e0eab9526b85663267745e380cd5df32bb3a101fbccf47",
+      "config_hash": "3b5062da9086f9919ca54f3d6afba0afb5b7e2db462efce2d8c056b0fce5a4b7",
+      "generated_at_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8"
+    },
+    "qwen3.5-4b/r5b": {
+      "file": "experiments/results/queries/qwen3.5-4b/r5b/stackoverflow.jsonl",
+      "sha256": "056749e61905da1b6d4ca1e4a9e619640c0fd1c24d74febb7aa45fb84c684766",
+      "config_hash": "00141694a1dd9f2a00a6429c9dd646091f4fe0e50fadff4147ab90403edf0218",
+      "generated_at_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8"
+    },
+    "qwen3.5-4b/r6": {
+      "file": "experiments/results/queries/qwen3.5-4b/r6/stackoverflow.jsonl",
+      "sha256": "129992cd46aaa57f43b18c815746870df024027f0f82bd67f5f65df0e9ad5207",
+      "config_hash": "73079c9dcf3bb4a2871db64d382248e1c4c573e08e9abde23cb054ae991f7a14",
+      "generated_at_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8"
+    },
+    "qwen3.5-4b/r7": {
+      "file": "experiments/results/queries/qwen3.5-4b/r7/stackoverflow.jsonl",
+      "sha256": "074f83e4976a8261dad54b33bb066e5eb03cb7fd7498cea90ea4cd338e379f6b",
+      "config_hash": "4991609e847ceddbc0596142680f791c111d4887025edce0277cc789370d02c8",
+      "generated_at_commit": "f65564e214e8539f2e4dcc968cbe00c52c7c07a8"
+    },
+    "qwen3.5-9b/r5": {
+      "file": "experiments/results/queries/qwen3.5-9b/r5/stackoverflow.jsonl",
+      "sha256": "90e6495c59551c137d6928becd49d812bc4cc9a49f6068cb37435e672ff6c6fc",
+      "config_hash": "96efc10ae2a9344126539e70d845452586711fb59f157ff979587bf2fcefc137",
+      "generated_at_commit": "d545f070a1619807119a9857f92b6ce6d9e6add1"
+    },
+    "qwen3.5-9b/r5b": {
+      "file": "experiments/results/queries/qwen3.5-9b/r5b/stackoverflow.jsonl",
+      "sha256": "6cbade65abe3ef0850bef18f0c3b0db9d0d6772c261a4271cc786606e6978e79",
+      "config_hash": "340d0c814c1592f56c22ccf248bfc6d5a9334bc5f198576e38d13f9771f6ed35",
+      "generated_at_commit": "d545f070a1619807119a9857f92b6ce6d9e6add1"
+    },
+    "qwen3.5-9b/r6": {
+      "file": "experiments/results/queries/qwen3.5-9b/r6/stackoverflow.jsonl",
+      "sha256": "16468660d77e89e3ff2598d6896de019aca452fa2e86ed0a583ecb69a720277e",
+      "config_hash": "90b13929327cb97703f7d184fafe84521b97ca1a8d9701c93415cbfc59a39c98",
+      "generated_at_commit": "d545f070a1619807119a9857f92b6ce6d9e6add1"
+    },
+    "qwen3.5-9b/r7": {
+      "file": "experiments/results/queries/qwen3.5-9b/r7/stackoverflow.jsonl",
+      "sha256": "e75c8264335084b491af49bc2998d6bf22fa964d3839d9b73e5d06a009634ce1",
+      "config_hash": "8ac85791bf42154fdbb10358c8afa11f7426d475b06ee3e42da9456c4dbf5a5f",
+      "generated_at_commit": "d545f070a1619807119a9857f92b6ce6d9e6add1"
+    }
+  },
+  "bm25_all_zero_pairs": 0,
+  "pairs_retrieved": 2087,
+  "profile": {
+    "bm25_build_s": 18.064423167030327,
+    "num_shards": 9,
+    "shards_reused": 9,
+    "docs_encoded_this_session": 0,
+    "encode_s_this_session": 0.0,
+    "cache_dir": "/Users/riyampatel/research/codeqa/.cache/embeddings/sbert/stackoverflow/model-e8c3b32edf54_data-8c3fa985016a_len384_bs128_shard12800",
+    "corpus_sha256": "13575731283e044dcd3b8a80502364c9e09285add21dd41c53713cc9239f778b",
+    "cache_verification": {
+      "utc": "2026-12-12T18:52:13+00:00",
+      "method": "manifest corpus_sha256 equals sha256 of current ids+texts; fixed-seed re-encode sample compared with cached rows",
+      "corpus_sha256": "13575731283e044dcd3b8a80502364c9e09285add21dd41c53713cc9239f778b",
+      "data_revision": "8c3fa985016abc6b0e914d82dd01950e0669c0b7",
+      "shards_checked": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_abs_diff_allowed": 0.001,
+      "sample_size": 512,
+      "seed": 0,
+      "max_abs_diff": 1.986045390367508e-07,
+      "min_cosine": 0.9999998807907104,
+      "passed": true
+    },
+    "retrieve_s": 24.576409916975535,
+    "total_s": 62.3817705840338,
+    "peak_rss_gb": 3.0195465087890625,
+    "mps_driver_allocated_gb": 6.18035888671875
+  },
+  "metadata": {
+    "created_utc": "2026-12-12T18:52:45+00:00",
+    "git_commit": "579e8e9c9933c4d7bd56e7159aac481b826406d4",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "packages": {
+      "datasets": "5.2.0",
+      "numpy": "2.5.5",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "evaluation": {
+      "top_k": 100,
+      "ndcg_k": [
+        10
+      ],
+      "recall_k": [
+        1,
+        5,
+        10,
+        25,
+        100
+      ],
+      "tie_break": "score desc, doc_id desc (trec_eval order)",
+      "excluded_ids": "removed before top-k"
+    },
+    "versions": {
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.27.1",
+      "torch": "2.15.0",
+      "scikit-learn": "1.10.0"
+    }
+  },
+  "ndcg@10_x100": {
+    "flan-t5-base/r4/bm25": {
+      "main": 14.17,
+      "pre_2026_11_07": 13.93
+    },
+    "flan-t5-base/r4/sbert": {
+      "main": 7.34,
+      "pre_2026_11_07": 7.09
+    },
+    "flan-t5-base/r4/fused": {
+      "main": 12.9,
+      "pre_2026_11_07": 12.6
+    },
+    "qwen3.5-4b/r5/bm25": {
+      "main": 26.59,
+      "pre_2026_11_07": 25.84
+    },
+    "qwen3.5-4b/r5/sbert": {
+      "main": 12.18,
+      "pre_2026_11_07": 11.83
+    },
+    "qwen3.5-4b/r5/fused": {
+      "main": 22.62,
+      "pre_2026_11_07": 22.06
+    },
+    "qwen3.5-4b/r5b/bm25": {
+      "main": 24.96,
+      "pre_2026_11_07": 24.18
+    },
+    "qwen3.5-4b/r5b/sbert": {
+      "main": 15.2,
+      "pre_2026_11_07": 14.65
+    },
+    "qwen3.5-4b/r5b/fused": {
+      "main": 24.17,
+      "pre_2026_11_07": 23.17
+    },
+    "qwen3.5-4b/r6/bm25": {
+      "main": 20.2,
+      "pre_2026_11_07": 19.94
+    },
+    "qwen3.5-4b/r6/sbert": {
+      "main": 14.97,
+      "pre_2026_11_07": 14.49
+    },
+    "qwen3.5-4b/r6/fused": {
+      "main": 22.41,
+      "pre_2026_11_07": 21.7
+    },
+    "qwen3.5-4b/r7/bm25": {
+      "main": 22.33,
+      "pre_2026_11_07": 21.88
+    },
+    "qwen3.5-4b/r7/sbert": {
+      "main": 13.43,
+      "pre_2026_11_07": 13.1
+    },
+    "qwen3.5-4b/r7/fused": {
+      "main": 20.05,
+      "pre_2026_11_07": 19.66
+    },
+    "qwen3.5-9b/r5/bm25": {
+      "main": 26.4,
+      "pre_2026_11_07": 25.67
+    },
+    "qwen3.5-9b/r5/sbert": {
+      "main": 15.56,
+      "pre_2026_11_07": 15.1
+    },
+    "qwen3.5-9b/r5/fused": {
+      "main": 22.67,
+      "pre_2026_11_07": 21.98
+    },
+    "qwen3.5-9b/r5b/bm25": {
+      "main": 23.38,
+      "pre_2026_11_07": 22.84
+    },
+    "qwen3.5-9b/r5b/sbert": {
+      "main": 15.0,
+      "pre_2026_11_07": 14.6
+    },
+    "qwen3.5-9b/r5b/fused": {
+      "main": 22.48,
+      "pre_2026_11_07": 21.75
+    },
+    "qwen3.5-9b/r6/bm25": {
+      "main": 20.55,
+      "pre_2026_11_07": 20.09
+    },
+    "qwen3.5-9b/r6/sbert": {
+      "main": 13.53,
+      "pre_2026_11_07": 13.36
+    },
+    "qwen3.5-9b/r6/fused": {
+      "main": 20.64,
+      "pre_2026_11_07": 20.16
+    },
+    "qwen3.5-9b/r7/bm25": {
+      "main": 21.53,
+      "pre_2026_11_07": 21.2
+    },
+    "qwen3.5-9b/r7/sbert": {
+      "main": 13.99,
+      "pre_2026_11_07": 13.67
+    },
+    "qwen3.5-9b/r7/fused": {
+      "main": 22.11,
+      "pre_2026_11_07": 21.68
+    }
+  }
+}
