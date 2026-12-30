@@ -88,4 +88,4 @@ history; this does not affect the code.
 
 ## Licence
 
-[LICENCE TO BE CHOSEN]
+MIT
